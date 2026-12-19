@@ -1,0 +1,128 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: #1c1917; background: #fffaf5; line-height: 1.55; }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+    header { border-bottom: 1px solid #eadfd3; background: #fffdfa; }
+    .nav { display: flex; align-items: center; gap: 14px; padding: 16px 0; }
+    .logo { display: inline-flex; align-items: center; gap: 10px; color: #1c1917; text-decoration: none; font-weight: 800; font-size: 20px; margin-right: auto; }
+    .icon-btn { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border: 1px solid #d6c7b8; border-radius: 10px; background: #fff; color: #1c1917; cursor: pointer; text-decoration: none; }
+    .icon { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    .hero { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 36px; align-items: center; padding: 52px 0 40px; }
+    h1 { font-size: 42px; line-height: 1.12; margin: 0 0 14px; letter-spacing: -0.02em; }
+    .tagline { font-size: 18px; color: #b3aaa0; margin: 0 0 26px; max-width: 46ch; }
+    .btn { display: inline-block; background: #7c2d12; color: #fff; text-decoration: none; font-weight: 700; padding: 13px 22px; border-radius: 10px; }
+    .btn:hover { background: #6b2410; }
+    .hero-img { width: 100%; height: auto; border-radius: 18px; display: block; }
+    section { padding: 30px 0; }
+    h2 { font-size: 28px; margin: 0 0 18px; letter-spacing: -0.01em; }
+    .tools { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px; margin-bottom: 28px; }
+    .field { display: flex; flex-direction: column; gap: 6px; }
+    .field-label { font-size: 13px; font-weight: 700; color: #44403c; }
+    .field-row { display: flex; gap: 8px; }
+    .field-row input { flex: 1; min-width: 0; }
+    .tools .field { min-width: 0; }
+    .field input, .field select { width: 100%; font: inherit; padding: 12px 14px; border: 1px solid #d6c7b8; border-radius: 10px; background: #fff; color: #1c1917; }
+    .product-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+    .product { border: 1px solid #eadfd3; border-radius: 16px; background: #fff; padding: 16px; }
+    .product img { width: 100%; height: 220px; object-fit: contain; display: block; margin-bottom: 12px; }
+    .product h3 { margin: 0 0 6px; font-size: 20px; }
+    .product .note { color: #b3aaa0; margin: 0 0 10px; }
+    .price { color: #b3aaa0; font-size: 24px; font-weight: 700; margin: 0 0 12px; }
+    .product a { color: #7c2d12; font-weight: 700; }
+    iframe { border: 1px solid #eadfd3; border-radius: 14px; display: block; width: 100%; height: 220px; background: #f5eee6; }
+    footer { border-top: 1px solid #eadfd3; margin-top: 30px; padding: 26px 0 40px; }
+    .footer-note { color: #b3aaa0; margin: 0; }
+    @media (max-width: 760px) { .hero, .product-grid { grid-template-columns: 1fr; } .tools { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="logo" href="#top">
+        <img src="images/harbor-and-bean-logo.svg" width="32" height="32">
+        Harbor &amp; Bean
+      </a>
+      <button class="icon-btn menu-toggle" id="open-menu" type="button">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <a class="icon-btn cart-link" id="cart-link" href="/cart">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M3 4h2l2.4 11h11.2l2-8H7"/></svg>
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+    <div class="wrap">
+      <section class="hero">
+        <div>
+          <h1>Small-batch coffee, roasted on the harbour</h1>
+          <p class="tagline">Single-origin beans roasted every Tuesday and delivered to your door within 48 hours.</p>
+          <a class="btn" href="#shop">Shop this week's roast</a>
+        </div>
+        <img class="hero-img" src="images/hero-pour-over-coffee.svg" width="620" height="440">
+      </section>
+
+      <section id="shop">
+        <h2>Find your roast</h2>
+        <form class="tools" action="#" method="get">
+          <div class="field field-search">
+            <span class="field-label">Search coffee</span>
+            <div class="field-row">
+              <input type="search" name="q">
+              <button class="icon-btn search-btn" type="submit">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+              </button>
+            </div>
+          </div>
+          <div class="field">
+            <span class="field-label">Roast level</span>
+            <select name="roast">
+              <option value="">Choose a roast</option>
+              <option value="light">Light</option>
+              <option value="medium">Medium</option>
+              <option value="dark">Dark</option>
+            </select>
+          </div>
+          <div class="field">
+            <span class="field-label">Email for roast alerts</span>
+            <input type="email" name="email" autocomplete="email">
+          </div>
+        </form>
+
+        <div class="product-grid">
+          <article class="product">
+            <img src="images/ethiopia-yirgacheffe-bag.svg" width="320" height="260">
+            <h3>Ethiopia Yirgacheffe</h3>
+            <p class="note">Floral, bright and tea-like with a lemon finish.</p>
+            <p class="price">&euro;14.90</p>
+            <a href="/products/ethiopia-yirgacheffe">View product</a>
+          </article>
+          <article class="product">
+            <img src="images/harbour-espresso-blend.svg" width="320" height="260" alt="Bag of Harbour Espresso Blend coffee">
+            <h3>Harbour Espresso Blend</h3>
+            <p class="note">Dark chocolate, toasted hazelnut and a syrupy body.</p>
+            <p>&euro;13.50</p>
+            <a href="/products/harbour-espresso-blend">View product</a>
+          </article>
+        </div>
+      </section>
+
+      <section>
+        <h2>Visit the roastery</h2>
+        <iframe src="map.html" width="100%" height="220"></iframe>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p class="footer-note">&copy; 2026 Harbor &amp; Bean Roastery &middot; 12 Quay Street</p>
+    </div>
+  </footer>
+</body>
+</html>

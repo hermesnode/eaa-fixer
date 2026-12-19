@@ -1,0 +1,1301 @@
+<!doctype html>
+<html lang="en" data-theme="auto">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="EAA / WCAG 2.1 AA accessibility report for http://127.0.0.1:8765/demo/">
+  <title>127.0.0.1 — EAA Accessibility Report</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f4f6fb;
+      --bg-accent: radial-gradient(circle at 12% -8%, rgba(99, 102, 241, 0.18), transparent 38%), radial-gradient(circle at 92% 2%, rgba(14, 165, 233, 0.14), transparent 34%);
+      --panel: #ffffff;
+      --panel-2: #f8fafc;
+      --panel-3: #eef2f7;
+      --text: #0f172a;
+      --text-soft: #334155;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --accent: #6366f1;
+      --accent-strong: #4f46e5;
+      --accent-contrast: #ffffff;
+      --focus: #4f46e5;
+      --code-bg: #0f172a;
+      --code-text: #e2e8f0;
+      --code-border: #1e293b;
+      --shadow: 0 20px 55px rgba(15, 23, 42, 0.08);
+      --shadow-soft: 0 8px 24px rgba(15, 23, 42, 0.05);
+      --critical: #dc2626;
+      --critical-bg: #fee2e2;
+      --serious: #c2410c;
+      --serious-bg: #ffedd5;
+      --moderate: #a16207;
+      --moderate-bg: #fef9c3;
+      --minor: #0369a1;
+      --minor-bg: #e0f2fe;
+      --pass: #15803d;
+      --pass-bg: #dcfce7;
+      --score-excellent: #16a34a;
+      --score-fair: #d97706;
+      --score-poor: #dc2626;
+      --ring-track: #e2e8f0;
+      --radius: 20px;
+      --radius-sm: 12px;
+      --max: 1180px;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+      --sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+
+    html[data-theme="dark"] {
+      color-scheme: dark;
+      --bg: #070a12;
+      --bg-accent: radial-gradient(circle at 12% -8%, rgba(99, 102, 241, 0.22), transparent 40%), radial-gradient(circle at 92% 2%, rgba(14, 165, 233, 0.16), transparent 36%);
+      --panel: #0e1421;
+      --panel-2: #121a2a;
+      --panel-3: #172033;
+      --text: #f1f5f9;
+      --text-soft: #cbd5e1;
+      --muted: #94a3b8;
+      --border: #1f2a3d;
+      --border-strong: #2c3a52;
+      --accent: #818cf8;
+      --accent-strong: #6366f1;
+      --accent-contrast: #0b1020;
+      --focus: #a5b4fc;
+      --code-bg: #060910;
+      --code-text: #dbe7f5;
+      --code-border: #1b2639;
+      --shadow: 0 24px 70px rgba(0, 0, 0, 0.5);
+      --shadow-soft: 0 10px 30px rgba(0, 0, 0, 0.32);
+      --critical: #f87171;
+      --critical-bg: rgba(248, 113, 113, 0.14);
+      --serious: #fb923c;
+      --serious-bg: rgba(251, 146, 60, 0.14);
+      --moderate: #facc15;
+      --moderate-bg: rgba(250, 204, 21, 0.14);
+      --minor: #60a5fa;
+      --minor-bg: rgba(96, 165, 250, 0.14);
+      --pass: #4ade80;
+      --pass-bg: rgba(74, 222, 128, 0.12);
+      --score-excellent: #4ade80;
+      --score-fair: #fbbf24;
+      --score-poor: #f87171;
+      --ring-track: #1f2a3d;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      html[data-theme="auto"] {
+        color-scheme: dark;
+        --bg: #070a12;
+        --bg-accent: radial-gradient(circle at 12% -8%, rgba(99, 102, 241, 0.22), transparent 40%), radial-gradient(circle at 92% 2%, rgba(14, 165, 233, 0.16), transparent 36%);
+        --panel: #0e1421;
+        --panel-2: #121a2a;
+        --panel-3: #172033;
+        --text: #f1f5f9;
+        --text-soft: #cbd5e1;
+        --muted: #94a3b8;
+        --border: #1f2a3d;
+        --border-strong: #2c3a52;
+        --accent: #818cf8;
+        --accent-strong: #6366f1;
+        --accent-contrast: #0b1020;
+        --focus: #a5b4fc;
+        --code-bg: #060910;
+        --code-text: #dbe7f5;
+        --code-border: #1b2639;
+        --shadow: 0 24px 70px rgba(0, 0, 0, 0.5);
+        --shadow-soft: 0 10px 30px rgba(0, 0, 0, 0.32);
+        --critical: #f87171;
+        --critical-bg: rgba(248, 113, 113, 0.14);
+        --serious: #fb923c;
+        --serious-bg: rgba(251, 146, 60, 0.14);
+        --moderate: #facc15;
+        --moderate-bg: rgba(250, 204, 21, 0.14);
+        --minor: #60a5fa;
+        --minor-bg: rgba(96, 165, 250, 0.14);
+        --pass: #4ade80;
+        --pass-bg: rgba(74, 222, 128, 0.12);
+        --score-excellent: #4ade80;
+        --score-fair: #fbbf24;
+        --score-poor: #f87171;
+        --ring-track: #1f2a3d;
+      }
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: var(--sans);
+      background: var(--bg-accent), var(--bg);
+      background-attachment: fixed;
+      color: var(--text);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent-strong); text-underline-offset: 3px; }
+    a:hover { color: var(--accent); }
+    :focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 4px; }
+    .sr-only {
+      position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+      overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+    }
+    .skip-link {
+      position: absolute; left: 16px; top: -80px; z-index: 100;
+      background: var(--accent-strong); color: var(--accent-contrast);
+      padding: 10px 16px; border-radius: 10px; font-weight: 700;
+    }
+    .skip-link:focus { top: 16px; }
+
+    .topbar {
+      position: sticky; top: 0; z-index: 40;
+      border-bottom: 1px solid var(--border);
+      background: var(--panel);
+      background: color-mix(in srgb, var(--panel) 86%, transparent);
+      backdrop-filter: blur(14px);
+    }
+    .topbar-inner {
+      max-width: var(--max); margin: 0 auto; padding: 14px 24px;
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; letter-spacing: -0.02em; }
+    .brand-mark {
+      width: 34px; height: 34px; border-radius: 10px;
+      display: grid; place-items: center;
+      background: linear-gradient(135deg, var(--accent), #0ea5e9);
+      color: #fff; font-size: 15px; font-weight: 900;
+    }
+    .brand span { font-size: 18px; }
+    .brand small { display: block; color: var(--muted); font-size: 11px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
+    .top-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
+    .license-badge {
+      font-size: 11px; font-weight: 800; letter-spacing: .09em;
+      padding: 4px 8px; border-radius: 999px; border: 1px solid var(--border-strong);
+    }
+    .license-free { color: var(--muted); background: var(--panel-2); }
+    .license-pro { color: var(--pass); background: var(--pass-bg); border-color: transparent; }
+
+    .btn {
+      appearance: none; border: 1px solid var(--border-strong);
+      background: var(--panel-2); color: var(--text);
+      font: inherit; font-size: 14px; font-weight: 700;
+      padding: 9px 14px; border-radius: 10px; cursor: pointer;
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      text-decoration: none; transition: transform .15s ease, background .15s ease, border-color .15s ease;
+    }
+    .btn:hover { background: var(--panel-3); transform: translateY(-1px); }
+    .btn-primary { background: var(--accent-strong); border-color: var(--accent-strong); color: var(--accent-contrast); }
+    .btn-primary:hover { background: var(--accent); border-color: var(--accent); color: var(--accent-contrast); }
+    .btn-ghost { background: transparent; }
+    .theme-btn { width: 40px; height: 38px; padding: 0; font-size: 17px; }
+
+    main { max-width: var(--max); margin: 0 auto; padding: 32px 24px 64px; }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .hero {
+      display: grid; grid-template-columns: minmax(0, 1fr) auto;
+      gap: 28px; align-items: center;
+      padding: 38px; margin-bottom: 20px;
+      box-shadow: var(--shadow);
+      overflow: hidden; position: relative;
+    }
+    .hero::after {
+      content: ""; position: absolute; inset: auto -80px -120px auto;
+      width: 340px; height: 340px; border-radius: 50%;
+      background: radial-gradient(circle, color-mix(in srgb, var(--accent) 16%, transparent), transparent 68%);
+      pointer-events: none;
+    }
+    .eyebrow {
+      margin: 0 0 6px; font-size: 12px; font-weight: 800; letter-spacing: .12em;
+      text-transform: uppercase; color: var(--muted);
+    }
+    .hero h1 { margin: 0; font-size: clamp(24px, 3.4vw, 42px); line-height: 1.12; letter-spacing: -0.035em; overflow-wrap: anywhere; }
+    .hero .lead { margin: 12px 0 0; color: var(--text-soft); font-size: 16px; }
+    .hero-meta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+    .hero-meta span, .tag {
+      display: inline-block; font-size: 12px; font-weight: 700;
+      color: var(--text-soft); background: var(--panel-2);
+      border: 1px solid var(--border); border-radius: 999px; padding: 4px 9px;
+    }
+    .score-wrap { display: flex; flex-direction: column; align-items: center; gap: 8px; position: relative; z-index: 1; }
+    .score-ring {
+      width: 160px; height: 160px; border-radius: 50%;
+      background: conic-gradient(var(--ring-color) calc(var(--score) * 1%), var(--ring-track) 0);
+      display: grid; place-items: center; position: relative;
+      box-shadow: inset 0 0 0 1px var(--border);
+    }
+    .score-ring::before {
+      content: ""; position: absolute; inset: 13px; border-radius: 50%;
+      background: var(--panel); box-shadow: inset 0 0 0 1px var(--border);
+    }
+    .score-inner { position: relative; text-align: center; line-height: 1; }
+    .score-inner strong { display: block; font-size: 48px; letter-spacing: -0.06em; }
+    .score-inner span { color: var(--muted); font-size: 12px; font-weight: 700; }
+    .score-label { font-weight: 800; color: var(--ring-color); }
+
+    .stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-bottom: 20px; }
+    .stat { padding: 18px 20px; }
+    .stat-value { display: block; font-size: 28px; font-weight: 850; letter-spacing: -0.04em; line-height: 1.1; }
+    .stat-label { color: var(--muted); font-size: 13px; font-weight: 600; }
+    .stat-sub { display: block; margin-top: 4px; color: var(--muted); font-size: 12px; }
+
+    .upsell {
+      display: flex; align-items: center; justify-content: space-between; gap: 24px;
+      padding: 24px 28px; margin-bottom: 20px;
+      border: 1px solid var(--border-strong);
+      border: 1px solid color-mix(in srgb, var(--accent) 40%, var(--border));
+      border-radius: var(--radius);
+      background: var(--panel);
+      background:
+        linear-gradient(120deg, color-mix(in srgb, var(--accent) 14%, var(--panel)), var(--panel) 62%);
+    }
+    .upsell h2 { margin: 8px 0 4px; font-size: 20px; letter-spacing: -0.02em; }
+    .upsell p { margin: 0; color: var(--text-soft); max-width: 760px; }
+    .pill {
+      display: inline-block; font-size: 11px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase;
+      color: var(--accent-strong); background: color-mix(in srgb, var(--accent) 16%, transparent);
+      padding: 4px 9px; border-radius: 999px;
+    }
+
+    .controls {
+      position: sticky; top: 67px; z-index: 30;
+      display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap;
+      padding: 14px 16px; margin-bottom: 22px;
+      background: var(--panel);
+      background: color-mix(in srgb, var(--panel) 92%, transparent);
+      backdrop-filter: blur(12px);
+    }
+    .filters { display: flex; gap: 8px; flex-wrap: wrap; }
+    .chip {
+      appearance: none; cursor: pointer; font: inherit; font-size: 13px; font-weight: 700;
+      border: 1px solid var(--border); background: var(--panel-2); color: var(--text-soft);
+      border-radius: 999px; padding: 7px 12px; display: inline-flex; gap: 7px; align-items: center;
+    }
+    .chip:hover { border-color: var(--border-strong); }
+    .chip[aria-pressed="true"] { background: var(--text); color: var(--panel); border-color: var(--text); }
+    .chip .chip-count { opacity: .75; font-variant-numeric: tabular-nums; }
+    .search { position: relative; min-width: min(280px, 100%); }
+    .search input {
+      width: 100%; font: inherit; font-size: 14px;
+      padding: 9px 13px 9px 36px; border-radius: 10px;
+      border: 1px solid var(--border-strong); background: var(--panel-2); color: var(--text);
+    }
+    .search::before {
+      content: "⌕"; position: absolute; left: 12px; top: 50%; transform: translateY(-52%);
+      color: var(--muted); font-size: 18px; pointer-events: none;
+    }
+
+    .page { padding: 28px; margin-bottom: 22px; }
+    .page-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 18px; }
+    .page-title h2 { margin: 0 0 4px; font-size: 22px; letter-spacing: -0.02em; overflow-wrap: anywhere; }
+    .page-title a { font-size: 13px; overflow-wrap: anywhere; color: var(--muted); }
+    .page-score {
+      flex: 0 0 auto; width: 76px; height: 76px; border-radius: 50%;
+      background: conic-gradient(var(--ring-color) calc(var(--score) * 1%), var(--ring-track) 0);
+      display: grid; place-items: center; position: relative;
+    }
+    .page-score::before { content: ""; position: absolute; inset: 7px; border-radius: 50%; background: var(--panel); }
+    .page-score span { position: relative; font-weight: 850; font-size: 22px; letter-spacing: -0.04em; }
+    .page-score small { position: absolute; bottom: 19px; font-size: 8px; color: var(--muted); font-weight: 700; }
+    .page-meta { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 6px; padding-bottom: 18px; border-bottom: 1px solid var(--border); }
+    .count {
+      font-size: 12px; font-weight: 650; color: var(--text-soft);
+      background: var(--panel-2); border: 1px solid var(--border);
+      border-radius: 999px; padding: 4px 9px;
+    }
+    .count strong { font-weight: 850; }
+    .count-critical { color: var(--critical); background: var(--critical-bg); border-color: transparent; }
+    .count-serious { color: var(--serious); background: var(--serious-bg); border-color: transparent; }
+    .count-moderate { color: var(--moderate); background: var(--moderate-bg); border-color: transparent; }
+    .count-minor { color: var(--minor); background: var(--minor-bg); border-color: transparent; }
+    .count-pass { color: var(--pass); background: var(--pass-bg); border-color: transparent; }
+    .count-fail { color: var(--critical); background: var(--critical-bg); }
+
+    .page-error {
+      margin-top: 18px; padding: 14px 16px; border-radius: var(--radius-sm);
+      background: var(--critical-bg); color: var(--critical); border: 1px solid var(--critical);
+      border-color: color-mix(in srgb, var(--critical) 35%, transparent);
+      font-size: 14px;
+    }
+    .empty-state { margin: 22px 0 4px; padding: 18px; border-radius: var(--radius-sm); background: var(--pass-bg); color: var(--pass); font-weight: 650; }
+
+    .violation { padding: 24px 0; border-top: 1px solid var(--border); }
+    .violation:first-child { border-top: 0; padding-top: 20px; }
+    .violation-head h3 { margin: 10px 0 6px; font-size: 19px; letter-spacing: -0.015em; }
+    .violation-desc { margin: 0; color: var(--text-soft); }
+    .badges { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .badge {
+      font-size: 11px; font-weight: 850; letter-spacing: .07em; text-transform: uppercase;
+      border-radius: 999px; padding: 4px 9px;
+    }
+    .badge-critical { color: var(--critical); background: var(--critical-bg); }
+    .badge-serious { color: var(--serious); background: var(--serious-bg); }
+    .badge-moderate { color: var(--moderate); background: var(--moderate-bg); }
+    .badge-minor { color: var(--minor); background: var(--minor-bg); }
+    .rule-id { font-family: var(--mono); font-size: 12px; color: var(--muted); }
+    .violation-meta { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-top: 12px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; }
+    .docs-link { font-size: 13px; font-weight: 650; white-space: nowrap; }
+
+    .node {
+      margin-top: 18px; padding: 18px;
+      background: var(--panel-2); border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+    }
+    .node-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+    .node-selector { display: flex; align-items: center; gap: 8px; min-width: 0; }
+    .node-selector > span { font-size: 11px; font-weight: 800; letter-spacing: .09em; text-transform: uppercase; color: var(--muted); }
+    .node-selector code {
+      font-family: var(--mono); font-size: 12px; color: var(--text-soft);
+      overflow-wrap: anywhere; background: var(--panel); border: 1px solid var(--border);
+      border-radius: 7px; padding: 4px 7px;
+    }
+    .confidence { font-size: 11px; font-weight: 800; padding: 4px 8px; border-radius: 999px; white-space: nowrap; }
+    .confidence-high { color: var(--pass); background: var(--pass-bg); }
+    .confidence-medium { color: var(--moderate); background: var(--moderate-bg); }
+    .confidence-manual { color: var(--muted); background: var(--panel-3); }
+    .fix-explanation { margin: 12px 0; color: var(--text-soft); font-size: 14px; }
+
+    .diff { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .panel { border-radius: 10px; overflow: hidden; border: 1px solid var(--border); background: var(--panel); }
+    .panel-fix { border-color: var(--pass); border-color: color-mix(in srgb, var(--pass) 42%, var(--border)); }
+    .panel-head {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      padding: 8px 12px; border-bottom: 1px solid var(--border);
+      background: var(--panel-3); font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--muted);
+    }
+    .panel pre {
+      margin: 0; padding: 14px; overflow: auto; max-height: 360px;
+      background: var(--code-bg); color: var(--code-text);
+      font-family: var(--mono); font-size: 12.5px; line-height: 1.6; tab-size: 2;
+    }
+    .panel code { font-family: inherit; white-space: pre; }
+    .copy-btn {
+      appearance: none; cursor: pointer; font: inherit; font-size: 10px; font-weight: 800;
+      letter-spacing: .04em; color: var(--accent-contrast); background: var(--accent-strong);
+      border: 0; border-radius: 6px; padding: 5px 9px;
+    }
+    .copy-btn:hover { background: var(--accent); }
+    .copy-btn.copied { background: var(--pass); color: #041006; }
+    .notes { margin: 14px 0 0; padding-left: 20px; color: var(--text-soft); font-size: 13px; }
+    .notes li + li { margin-top: 5px; }
+
+    .empty-results { margin: 20px 0; padding: 22px; text-align: center; color: var(--muted); }
+    .footer { max-width: var(--max); margin: 0 auto; padding: 0 24px 56px; color: var(--muted); font-size: 13px; }
+    .footer .card { padding: 22px 24px; }
+    .footer p { margin: 8px 0 0; }
+    .footer strong { color: var(--text-soft); }
+
+    @media (max-width: 860px) {
+      .hero { grid-template-columns: 1fr; padding: 28px; }
+      .score-wrap { align-items: flex-start; }
+      .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .diff { grid-template-columns: 1fr; }
+      .controls { top: 61px; }
+      .upsell { align-items: flex-start; flex-direction: column; }
+    }
+    @media (max-width: 560px) {
+      main { padding: 20px 14px 48px; }
+      .topbar-inner { padding: 12px 14px; }
+      .brand small { display: none; }
+      .hero, .page { padding: 20px; }
+      .stats { grid-template-columns: 1fr; }
+      .page-head { flex-direction: row; }
+      .page-score { width: 64px; height: 64px; }
+      .page-score small { bottom: 14px; }
+      .filters { width: 100%; }
+      .chip { flex: 1 0 auto; justify-content: center; }
+      .search { width: 100%; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; animation: none !important; }
+    }
+    @media print {
+      :root { --bg: #fff; --panel: #fff; --panel-2: #fff; --panel-3: #f3f4f6; --text: #111; --text-soft: #333; --muted: #555; --border: #ddd; --shadow: none; --shadow-soft: none; }
+      body { background: #fff; }
+      .topbar, .controls, .upsell, .copy-btn, .theme-btn, .btn, .skip-link { display: none !important; }
+      main, .footer { padding-left: 0; padding-right: 0; }
+      .card { box-shadow: none; break-inside: avoid; }
+      .page, .node, .panel { break-inside: avoid; }
+      .diff { grid-template-columns: 1fr; }
+      .panel pre { max-height: none; white-space: pre-wrap; background: #fff; color: #111; border: 1px solid #ddd; }
+      a { color: inherit; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to report</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">EA</span>
+        <div><span>EAA-Fixer</span><small>WCAG 2.1 AA report</small></div>
+        <span class="license-badge license-pro" title="Licensed to hello@sample-agency.example">PRO</span>
+      </div>
+      <div class="top-actions">
+        <button class="btn btn-ghost" id="download-json" type="button">Export JSON</button>
+        <button class="btn btn-ghost" id="print-btn" type="button">Print</button>
+        <button class="btn theme-btn" id="theme-toggle" type="button" aria-label="Toggle colour theme" title="Toggle colour theme"><span class="theme-icon" aria-hidden="true">◐</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero card" aria-labelledby="report-title">
+      <div>
+        <p class="eyebrow">Accessibility compliance report</p>
+        <h1 id="report-title">127.0.0.1</h1>
+        <p class="lead">http://127.0.0.1:8765/demo/</p>
+        <p class="lead">
+          1 page scanned
+          · 19 Dec 2026, 23:21 · 2.3s
+        </p>
+        <div class="hero-meta">
+          <span>WCAG 2.1 AA</span>
+          <span>EN 301 549</span>
+          <span>Pro scan</span>
+          <span>10 rules violated</span>
+        </div>
+      </div>
+      <div class="score-wrap">
+        <div class="score-ring" style="--score:59;--ring-color:var(--score-poor)" role="img" aria-label="Compliance score 59 out of 100, Poor">
+          <div class="score-inner"><strong>59</strong><span>/ 100</span></div>
+        </div>
+        <span class="score-label">Poor</span>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="Report summary">
+      <div class="stat card"><span class="stat-value">1</span><span class="stat-label">Pages scanned</span><span class="stat-sub">All pages analysed</span></div>
+      <div class="stat card"><span class="stat-value">18</span><span class="stat-label">Issues found</span><span class="stat-sub">10 rules violated</span></div>
+      <div class="stat card"><span class="stat-value" style="color:var(--critical)">17</span><span class="stat-label">Critical &amp; serious</span><span class="stat-sub">8 critical · 9 serious</span></div>
+      <div class="stat card"><span class="stat-value" style="color:var(--pass)">43</span><span class="stat-label">Checks passed</span><span class="stat-sub">18 fixes generated</span></div>
+    </section>
+
+    
+
+    <section class="controls card" aria-label="Filter report">
+      <div class="filters" role="group" aria-label="Filter by severity">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">All <span class="chip-count">18</span></button>
+        <button class="chip" type="button" data-filter="critical" aria-pressed="false">Critical <span class="chip-count">8</span></button>
+        <button class="chip" type="button" data-filter="serious" aria-pressed="false">Serious <span class="chip-count">9</span></button>
+        <button class="chip" type="button" data-filter="moderate" aria-pressed="false">Moderate <span class="chip-count">1</span></button>
+        <button class="chip" type="button" data-filter="minor" aria-pressed="false">Minor <span class="chip-count">0</span></button>
+      </div>
+      <label class="search">
+        <span class="sr-only">Search issues, rules and selectors</span>
+        <input id="report-search" type="search" placeholder="Search rule, selector or fix…" autocomplete="off">
+      </label>
+    </section>
+
+    <p class="sr-only" id="visible-count" aria-live="polite">18 issues shown.</p>
+    <p class="empty-results card" id="no-results" hidden>No issues match the current filters. <button class="btn btn-ghost" type="button" id="clear-filters">Clear filters</button></p>
+
+    
+    <section class="page card" data-page-section data-empty-page="false">
+      <header class="page-head">
+        <div class="page-title">
+          <p class="eyebrow">Page 1</p>
+          <h2>http://127.0.0.1:8765/demo/</h2>
+          <a href="http://127.0.0.1:8765/demo/" target="_blank" rel="noopener noreferrer">http://127.0.0.1:8765/demo/</a>
+        </div>
+        <div class="page-score" style="--score:59;--ring-color:var(--score-poor)">
+          <span>59</span><small>/100</small>
+        </div>
+      </header>
+      <div class="page-meta">
+        <span class="count">HTTP 200</span>
+        <span class="count count-critical"><strong>8</strong> critical</span><span class="count count-serious"><strong>9</strong> serious</span><span class="count count-moderate"><strong>1</strong> moderate</span><span class="count count-minor"><strong>0</strong> minor</span>
+        <span class="count count-pass"><strong>43</strong> checks passed</span>
+        
+      </div>
+      
+      
+      <div class="violations">
+    <article class="violation" data-violation data-severity="critical" data-search="button-name buttons must have discernible text ensure buttons have discernible text give this button an accessible name #open-menu confirm the inferred label matches what the control actually does. visible text is better than aria-label when the design allows it; use a visually-hidden span if needed. mark decorative icon fonts / svgs inside the control with aria-hidden=&quot;true&quot;. give this button an accessible name .search-btn confirm the inferred label matches what the control actually does. visible text is better than aria-label when the design allows it; use a visually-hidden span if needed. mark decorative icon fonts / svgs inside the control with aria-hidden=&quot;true&quot;.">
+      <header class="violation-head">
+        <div class="badges">
+          <span class="badge badge-critical">Critical</span>
+          <span class="rule-id">button-name</span>
+        </div>
+        <h3>Buttons must have discernible text</h3>
+        <p class="violation-desc">Ensure buttons have discernible text</p>
+        <div class="violation-meta">
+          <div class="tags"><span class="tag">WCAG 2.0 A</span><span class="tag">WCAG 4.1.2</span></div>
+          <a class="docs-link" href="https://dequeuniversity.com/rules/axe/4.14/button-name?application=playwright" target="_blank" rel="noopener noreferrer">Rule documentation <span aria-hidden="true">↗</span></a>
+        </div>
+      </header>
+      <div class="nodes">
+    <div class="node">
+      <div class="node-head">
+        <div class="node-selector"><span>Element</span><code>#open-menu</code></div>
+        <span class="confidence confidence-medium">Review wording</span>
+      </div>
+      <p class="fix-explanation">The button has no text or ARIA name. The inferred name &quot;Open menu&quot; comes from its icon, class, id or href. Apply the attribute and adjust the wording if needed.</p>
+      <div class="diff">
+        <div class="panel">
+          <div class="panel-head"><span>Before</span></div>
+          <pre><code class="language-html">&lt;button class=&quot;icon-btn menu-toggle&quot; id=&quot;open-menu&quot; type=&quot;button&quot;&gt;</code></pre>
+        </div>
+        <div class="panel panel-fix">
+          <div class="panel-head">
+            <span>After</span>
+            <button class="copy-btn" type="button" data-copy="code-0-0-0" aria-label="Copy fix for #open-menu">Copy fix</button>
+          </div>
+          <pre><code id="code-0-0-0" class="language-html">&lt;button class=&quot;icon-btn menu-toggle&quot; id=&quot;open-menu&quot; type=&quot;button&quot; aria-label=&quot;Open menu&quot;&gt;
+        &lt;svg class=&quot;icon&quot; viewBox=&quot;0 0 24 24&quot; aria-hidden=&quot;true&quot;&gt;&lt;path d=&quot;M4 7h16M4 12h16M4 17h16&quot;&gt;&lt;/path&gt;&lt;/svg&gt;
+      &lt;/button&gt;</code></pre>
+        </div>
+      </div>
+      <ul class="notes"><li>Confirm the inferred label matches what the control actually does.</li><li>Visible text is better than aria-label when the design allows it; use a visually-hidden span if needed.</li><li>Mark decorative icon fonts / SVGs inside the control with aria-hidden=&quot;true&quot;.</li></ul>
+    </div>
+    <div class="node">
+      <div class="node-head">
+        <div class="node-selector"><span>Element</span><code>.search-btn</code></div>
+        <span class="confidence confidence-medium">Review wording</span>
+      </div>
+      <p class="fix-explanation">The button has no text or ARIA name. The inferred name &quot;Search&quot; comes from its icon, class, id or href. Apply the attribute and adjust the wording if needed.</p>
+      <div class="diff">
+        <div class="panel">
+          <div class="panel-head"><span>Before</span></div>
+          <pre><code class="language-html">&lt;button class=&quot;icon-btn search-btn&quot; type=&quot;submit&quot;&gt;</code></pre>
+        </div>
+        <div class="panel panel-fix">
+          <div class="panel-head">
+            <span>After</span>
+            <button class="copy-btn" type="button" data-copy="code-0-0-1" aria-label="Copy fix for .search-btn">Copy fix</button>
+          </div>
+          <pre><code id="code-0-0-1" class="language-html">&lt;button class=&quot;icon-btn search-btn&quot; type=&quot;submit&quot; aria-label=&quot;Search&quot;&gt;
+                &lt;svg class=&quot;icon&quot; viewBox=&quot;0 0 24 24&quot; aria-hidden=&quot;true&quot;&gt;&lt;circle cx=&quot;11&quot; cy=&quot;11&quot; r=&quot;7&quot;&gt;&lt;/circle&gt;&lt;path d=&quot;m20 20-3.5-3.5&quot;&gt;&lt;/path&gt;&lt;/svg&gt;
+              &lt;/button&gt;</code></pre>
+        </div>
+      </div>
+      <ul class="notes"><li>Confirm the inferred label matches what the control actually does.</li><li>Visible text is better than aria-label when the design allows it; use a visually-hidden span if needed.</li><li>Mark decorative icon fonts / SVGs inside the control with aria-hidden=&quot;true&quot;.</li></ul>
+    </div></div>
+    </article>
+    <article class="violation" data-violation data-severity="serious" data-search="color-contrast elements must meet minimum color contrast ratio thresholds ensure the contrast between foreground and background colors meets wcag 2 aa minimum contrast ratio thresholds fix colour contrast on .tagline .tagline closest colour found by adjusting lightness only — hue and saturation are preserved. if the colour is inline, change style=&quot;color: #b3aaa0&quot; to style=&quot;color: #7e7265&quot;. check :hover, :focus, :active and visited states for the same text/background pair. fix colour contrast on article:nth-child(1) &gt; .note article:nth-child(1) &gt; .note closest colour found by adjusting lightness only — hue and saturation are preserved. if the colour is inline, change style=&quot;color: #b3aaa0&quot; to style=&quot;color: #807467&quot;. check :hover, :focus, :active and visited states for the same text/background pair. fix colour contrast on .price .price closest colour found by adjusting lightness only — hue and saturation are preserved. if the colour is inline, change style=&quot;color: #b3aaa0&quot; to style=&quot;color: #9f9387&quot;. check :hover, :focus, :active and visited states for the same text/background pair. large-text threshold applied (wcag 1.4.3): 24px normal or 18.66px bold needs 3:1. fix colour contrast on article:nth-child(2) &gt; .note article:nth-child(2) &gt; .note closest colour found by adjusting lightness only — hue and saturation are preserved. if the colour is inline, change style=&quot;color: #b3aaa0&quot; to style=&quot;color: #807467&quot;. check :hover, :focus, :active and visited states for the same text/background pair. fix colour contrast on .footer-note .footer-note closest colour found by adjusting lightness only — hue and saturation are preserved. if the colour is inline, change style=&quot;color: #b3aaa0&quot; to style=&quot;color: #7e7265&quot;. check :hover, :focus, :active and visited states for the same text/background pair.">
+      <header class="violation-head">
+        <div class="badges">
+          <span class="badge badge-serious">Serious</span>
+          <span class="rule-id">color-contrast</span>
+        </div>
+        <h3>Elements must meet minimum color contrast ratio thresholds</h3>
+        <p class="violation-desc">Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds</p>
+        <div class="violation-meta">
+          <div class="tags"><span class="tag">WCAG 2.0 AA</span><span class="tag">WCAG 1.4.3</span></div>
+          <a class="docs-link" href="https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright" target="_blank" rel="noopener noreferrer">Rule documentation <span aria-hidden="true">↗</span></a>
+        </div>
+      </header>
+      <div class="nodes">
+    <div class="node">
+      <div class="node-head">
+        <div class="node-selector"><span>Element</span><code>.tagline</code></div>
+        <span class="confidence confidence-high">Auto-fix</span>
+      </div>
+      <p class="fix-explanation">The text has a contrast ratio of 2.21:1 against its background. WCAG 2.1 AA requires 4.50:1. Replace the colour with #7e7265 (4.52:1).</p>
+      <div class="diff">
+        <div class="panel">
+          <div class="panel-head"><span>Before</span></div>
+          <pre><code class="language-css">/* Current: 2.21:1 (needs 4.50:1) */
+.tagline {
+  color: #b3aaa0;
+}</code></pre>
+        </div>
+        <div class="panel panel-fix">
+          <div class="panel-head">
+            <span>After</span>
+            <button class="copy-btn" type="button" data-copy="code-0-1-0" aria-label="Copy fix for .tagline">Copy fix</button>
+          </div>
+          <pre><code id="code-0-1-0" class="language-css">/* Fixed: 4.52:1 (needs 4.50:1) */
+.tagline {
+  color: #7e7265;
+}</code></pre>
+        </div>
+      </div>
+      <ul class="notes"><li>Closest colour found by adjusting lightness only — hue and saturation are preserved.</li><li>If the colour is inline, change style=&quot;color: #b3aaa0&quot; to style=&quot;color: #7e7265&quot;.</li><li>Check :hover, :focus, :active and visited states for the same text/background pair.</li></ul>
+    </div>
+    <div class="node">
+      <div class="node-head">
+        <div class="node-selector"><span>Element</span><code>article:nth-child(1) &gt; .note</code></div>
+        <span class="confidence confidence-high">Auto-fix</span>
+      </div>
+      <p class="fix-explanation">The text has a contrast ratio of 2.29:1 against its background. WCAG 2.1 AA requires 4.50:1. Replace the colour with #807467 (4.55:1).</p>
+      <div class="diff">
+        <div class="panel">
+          <div class="panel-head"><span>Before</span></div>
+          <pre><code class="language-css">/* Current: 2.29:1 (needs 4.50:1) */
+article:nth-child(1) &gt; .note {
+  color: #b3aaa0;
+}</code></pre>
+        </div>
+        <div class="panel panel-fix">
+          <div class="panel-head">
+            <span>After</span>
+            <button class="copy-btn" type="button" data-copy="code-0-1-1" aria-label="Copy fix for article:nth-child(1) &gt; .note">Copy fix</button>
+          </div>
+          <pre><code id="code-0-1-1" class="language-css">/* Fixed: 4.55:1 (needs 4.50:1) */
+article:nth-child(1) &gt; .note {
+  color: #807467;
+}</code></pre>
+        </div>
+      </div>
+      <ul class="notes"><li>Closest colour found by adjusting lightness only — hue and saturation are preserved.</li><li>If the colour is inline, change style=&quot;color: #b3aaa0&quot; to style=&quot;color: #807467&quot;.</li><li>Check :hover, :focus, :active and visited states for the same text/background pair.</li></ul>
+    </div>
+    <div class="node">
+      <div class="node-head">
+        <div class="node-selector"><span>Element</span><code>.price</code></div>
+        <span class="confidence confidence-high">Auto-fix</span>
+      </div>
+      <p class="fix-explanation">The text has a contrast ratio of 2.29:1 against its background. WCAG 2.1 AA requires 3.00:1. Replace the colour with #9f9387 (3.00:1).</p>
+      <div class="diff">
+        <div class="panel">
+          <div class="panel-head"><span>Before</span></div>
+          <pre><code class="language-css">/* Current: 2.29:1 (needs 3.00:1) */
+.price {
+  color: #b3aaa0;
+}</code></pre>
+        </div>
+        <div class="panel panel-fix">
+          <div class="panel-head">
+            <span>After</span>
+            <button class="copy-btn" type="button" data-copy="code-0-1-2" aria-label="Copy fix for .price">Copy fix</button>
+          </div>
+          <pre><code id="code-0-1-2" class="language-css">/* Fixed: 3.00:1 (needs 3.00:1) */
+.price {
+  color: #9f9387;
+}</code></pre>
+        </div>
+      </div>
+      <ul class="notes"><li>Closest colour found by adjusting lightness only — hue and saturation are preserved.</li><li>If the colour is inline, change style=&quot;color: #b3aaa0&quot; to style=&quot;color: #9f9387&quot;.</li><li>Check :hover, :focus, :active and visited states for the same text/background pair.</li><li>Large-text threshold applied (WCAG 1.4.3): 24px normal or 18.66px bold needs 3:1.</li></ul>
+    </div>
+    <div class="node">
+      <div class="node-head">
+        <div class="node-selector"><span>Element</span><code>article:nth-child(2) &gt; .note</code></div>
+        <span class="confidence confidence-high">Auto-fix</span>
+      </div>
+      <p class="fix-explanation">The text has a contrast ratio of 2.29:1 against its background. WCAG 2.1 AA requires 4.50:1. Replace the colour with #807467 (4.55:1).</p>
+      <div class="diff">
+        <div class="panel">
+          <div class="panel-head"><span>Before</span></div>
+          <pre><code class="language-css">/* Current: 2.29:1 (needs 4.50:1) */
+article:nth-child(2) &gt; .note {
+  color: #b3aaa0;
+}</code></pre>
+        </div>
+        <div class="panel panel-fix">
+          <div class="panel-head">
+            <span>After</span>
+            <button class="copy-btn" type="button" data-copy="code-0-1-3" aria-label="Copy fix for article:nth-child(2) &gt; .note">Copy fix</button>
+          </div>
+          <pre><code id="code-0-1-3" class="language-css">/* Fixed: 4.55:1 (needs 4.50:1) */
+article:nth-child(2) &gt; .note {
+  color: #807467;
+}</code></pre>
+        </div>
+      </div>
+      <ul class="notes"><li>Closest colour found by adjusting lightness only — hue and saturation are preserved.</li><li>If the colour is inline, change style=&quot;color: #b3aaa0&quot; to style=&quot;color: #807467&quot;.</li><li>Check :hover, :focus, :active and visited states for the same text/background pair.</li></ul>
+    </div>
+    <div class="node">
+      <div class="node-head">
+        <div class="node-selector"><span>Element</span><code>.footer-note</code></div>
+        <span class="confidence confidence-high">Auto-fix</span>
+      </div>
+      <p class="fix-explanation">The text has a contrast ratio of 2.21:1 against its background. WCAG 2.1 AA requires 4.50:1. Replace the colour with #7e7265 (4.52:1).</p>
+      <div class="diff">
+        <div class="panel">
+          <div class="panel-head"><span>Before</span></div>
+          <pre><code class="language-css">/* Current: 2.21:1 (needs 4.50:1) */
+.footer-note {
+  color: #b3aaa0;
+}</code></pre>
+        </div>
+        <div class="panel panel-fix">
+          <div class="panel-head">
+            <span>After</span>
+            <button class="copy-btn" type="button" data-copy="code-0-1-4" aria-label="Copy fix for .footer-note">Copy fix</button>
+          </div>
+          <pre><code id="code-0-1-4" class="language-css">/* Fixed: 4.52:1 (needs 4.50:1) */
+.footer-note {
+  color: #7e7265;
+}</code></pre>
+        </div>
+      </div>
+      <ul class="notes"><li>Closest colour found by adjusting lightness only — hue and saturation are preserved.</li><li>If the colour is inline, change style=&quot;color: #b3aaa0&quot; to style=&quot;color: #7e7265&quot;.</li><li>Check :hover, :focus, :active and visited states for the same text/background pair.</li></ul>
+    </div></div>
+    </article>
+    <article class="violation" data-violation data-severity="serious" data-search="document-title documents must have &lt;title&gt; element to aid in navigation ensure each html document contains a non-empty &lt;title&gt; element give the page a descriptive title html put the most specific information first. keep it concise (roughly 50–60 characters). make every page title unique.">
+      <header class="violation-head">
+        <div class="badges">
+          <span class="badge badge-serious">Serious</span>
+          <span class="rule-id">document-title</span>
+        </div>
+        <h3>Documents must have &lt;title&gt; element to aid in navigation</h3>
+        <p class="violation-desc">Ensure each HTML document contains a non-empty &lt;title&gt; element</p>
+        <div class="violation-meta">
+          <div class="tags"><span class="tag">WCAG 2.0 A</span><span class="tag">WCAG 2.4.2</span></div>
+          <a class="docs-link" href="https://dequeuniversity.com/rules/axe/4.14/document-title?application=playwright" target="_blank" rel="noopener noreferrer">Rule documentation <span aria-hidden="true">↗</span></a>
+        </div>
+      </header>
+      <div class="nodes">
+    <div class="node">
+      <div class="node-head">
+        <div class="node-selector"><span>Element</span><code>html</code></div>
+        <span class="confidence confidence-manual">Manual review</span>
+      </div>
+      <p class="fix-explanation">Each page needs a unique &lt;title&gt; that identifies its subject and, ideally, the site. It is the first thing screen readers announce.</p>
+      <div class="diff">
+        <div class="panel">
+          <div class="panel-head"><span>Before</span></div>
+          <pre><code class="language-html">&lt;html&gt;</code></pre>
+        </div>
+        <div class="panel panel-fix">
+          <div class="panel-head">
+            <span>After</span>
+            <button class="copy-btn" type="button" data-copy="code-0-2-0" aria-label="Copy snippet for html">Copy snippet</button>
+          </div>
+          <pre><code id="code-0-2-0" class="language-html">&lt;title&gt;Descriptive page title | Site name&lt;/title&gt;</code></pre>
+        </div>
+      </div>
+      <ul class="notes"><li>Put the most specific information first.</li><li>Keep it concise (roughly 50–60 characters).</li><li>Make every page title unique.</li></ul>
+    </div></div>
+    </article>
+    <article class="violation" data-violation data-severity="serious" data-search="frame-title frames must have an accessible name ensure &lt;iframe&gt; and &lt;frame&gt; elements have an accessible name give this frame a descriptive title iframe use a unique title for each frame. if the frame is decorative, consider removing it or hiding it from assistive technology.">
+      <header class="violation-head">
+        <div class="badges">
+          <span class="badge badge-serious">Serious</span>
+          <span class="rule-id">frame-title</span>
+        </div>
+        <h3>Frames must have an accessible name</h3>
+        <p class="violation-desc">Ensure &lt;iframe&gt; and &lt;frame&gt; elements have an accessible name</p>
+        <div class="violation-meta">
+          <div class="tags"><span class="tag">WCAG 2.0 A</span><span class="tag">WCAG 4.1.2</span></div>
+          <a class="docs-link" href="https://dequeuniversity.com/rules/axe/4.14/frame-title?application=playwright" target="_blank" rel="noopener noreferrer">Rule documentation <span aria-hidden="true">↗</span></a>
+        </div>
+      </header>
+      <div class="nodes">
+    <div class="node">
+      <div class="node-head">
+        <div class="node-selector"><span>Element</span><code>iframe</code></div>
+        <span class="confidence confidence-medium">Review wording</span>
+      </div>
+      <p class="fix-explanation">Screen-reader users navigate between frames by title. Describe the embedded content, not just &quot;frame&quot;.</p>
+      <div class="diff">
+        <div class="panel">
+          <div class="panel-head"><span>Before</span></div>
+          <pre><code class="language-html">&lt;iframe src=&quot;map.html&quot; width=&quot;100%&quot; height=&quot;220&quot;&gt;</code></pre>
+        </div>
+        <div class="panel panel-fix">
+          <div class="panel-head">
+            <span>After</span>
+            <button class="copy-btn" type="button" data-copy="code-0-3-0" aria-label="Copy fix for iframe">Copy fix</button>
+          </div>
+          <pre><code id="code-0-3-0" class="language-html">&lt;iframe src=&quot;map.html&quot; width=&quot;100%&quot; height=&quot;220&quot; title=&quot;Map&quot;&gt;</code></pre>
+        </div>
+      </div>
+      <ul class="notes"><li>Use a unique title for each frame.</li><li>If the frame is decorative, consider removing it or hiding it from assistive technology.</li></ul>
+    </div></div>
+    </article>
+    <article class="violation" data-violation data-severity="serious" data-search="html-has-lang &lt;html&gt; element must have a lang attribute ensure every html document has a lang attribute declare the page language html use the language actually used by the page, for example lang=&quot;de&quot;, lang=&quot;fr&quot; or lang=&quot;en-gb&quot;. if the page mixes languages, wrap foreign-language passages in an element with its own lang attribute. the default &quot;en&quot; below is a starting point — change it if your page is not in english.">
+      <header class="violation-head">
+        <div class="badges">
+          <span class="badge badge-serious">Serious</span>
+          <span class="rule-id">html-has-lang</span>
+        </div>
+        <h3>&lt;html&gt; element must have a lang attribute</h3>
+        <p class="violation-desc">Ensure every HTML document has a lang attribute</p>
+        <div class="violation-meta">
+          <div class="tags"><span class="tag">WCAG 2.0 A</span><span class="tag">WCAG 3.1.1</span></div>
+          <a class="docs-link" href="https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=playwright" target="_blank" rel="noopener noreferrer">Rule documentation <span aria-hidden="true">↗</span></a>
+        </div>
+      </header>
+      <div class="nodes">
+    <div class="node">
+      <div class="node-head">
+        <div class="node-selector"><span>Element</span><code>html</code></div>
+        <span class="confidence confidence-high">Auto-fix</span>
+      </div>
+      <p class="fix-explanation">Assistive technology uses the document language to choose pronunciation rules. Add the correct BCP 47 language tag to the &lt;html&gt; element.</p>
+      <div class="diff">
+        <div class="panel">
+          <div class="panel-head"><span>Before</span></div>
+          <pre><code class="language-html">&lt;html&gt;</code></pre>
+        </div>
+        <div class="panel panel-fix">
+          <div class="panel-head">
+            <span>After</span>
+            <button class="copy-btn" type="button" data-copy="code-0-4-0" aria-label="Copy fix for html">Copy fix</button>
+          </div>
+          <pre><code id="code-0-4-0" class="language-html">&lt;html lang=&quot;en&quot;&gt;</code></pre>
+        </div>
+      </div>
+      <ul class="notes"><li>Use the language actually used by the page, for example lang=&quot;de&quot;, lang=&quot;fr&quot; or lang=&quot;en-GB&quot;.</li><li>If the page mixes languages, wrap foreign-language passages in an element with its own lang attribute.</li><li>The default &quot;en&quot; below is a starting point — change it if your page is not in English.</li></ul>
+    </div></div>
+    </article>
+    <article class="violation" data-violation data-severity="critical" data-search="image-alt images must have alternative text ensure &lt;img&gt; elements have alternative text or a role of none or presentation add alternative text to this image img[width=&quot;32&quot;] replace the todo with a concise description (usually 5–15 words). do not start with &quot;image of&quot; or &quot;picture of&quot; — screen readers already announce that. if the image is purely decorative, use alt=&quot;&quot; so assistive technology skips it. for charts or infographics, put the key takeaway in alt and repeat the full data nearby. if the image is a logo, use the company name followed by &quot;logo&quot; (for example, alt=&quot;acme logo&quot;). add alternative text to this image .hero-img replace the todo with a concise description (usually 5–15 words). do not start with &quot;image of&quot; or &quot;picture of&quot; — screen readers already announce that. if the image is purely decorative, use alt=&quot;&quot; so assistive technology skips it. for charts or infographics, put the key takeaway in alt and repeat the full data nearby. if the image is a logo, use the company name followed by &quot;logo&quot; (for example, alt=&quot;acme logo&quot;). add alternative text to this image article:nth-child(1) &gt; img[width=&quot;320&quot;][height=&quot;260&quot;] replace the todo with a concise description (usually 5–15 words). do not start with &quot;image of&quot; or &quot;picture of&quot; — screen readers already announce that. if the image is purely decorative, use alt=&quot;&quot; so assistive technology skips it. for charts or infographics, put the key takeaway in alt and repeat the full data nearby. if the image is a logo, use the company name followed by &quot;logo&quot; (for example, alt=&quot;acme logo&quot;).">
+      <header class="violation-head">
+        <div class="badges">
+          <span class="badge badge-critical">Critical</span>
+          <span class="rule-id">image-alt</span>
+        </div>
+        <h3>Images must have alternative text</h3>
+        <p class="violation-desc">Ensure &lt;img&gt; elements have alternative text or a role of none or presentation</p>
+        <div class="violation-meta">
+          <div class="tags"><span class="tag">WCAG 2.0 A</span><span class="tag">WCAG 1.1.1</span></div>
+          <a class="docs-link" href="https://dequeuniversity.com/rules/axe/4.14/image-alt?application=playwright" target="_blank" rel="noopener noreferrer">Rule documentation <span aria-hidden="true">↗</span></a>
+        </div>
+      </header>
+      <div class="nodes">
+    <div class="node">
+      <div class="node-head">
+        <div class="node-selector"><span>Element</span><code>img[width=&quot;32&quot;]</code></div>
+        <span class="confidence confidence-medium">Review wording</span>
+      </div>
+      <p class="fix-explanation">Images that convey information need a short text alternative. Replace the placeholder with the purpose of the image, not a literal description of every pixel.</p>
+      <div class="diff">
+        <div class="panel">
+          <div class="panel-head"><span>Before</span></div>
+          <pre><code class="language-html">&lt;img src=&quot;images/harbor-and-bean-logo.svg&quot; width=&quot;32&quot; height=&quot;32&quot;&gt;</code></pre>
+        </div>
+        <div class="panel panel-fix">
+          <div class="panel-head">
+            <span>After</span>
+            <button class="copy-btn" type="button" data-copy="code-0-5-0" aria-label="Copy fix for img[width=&quot;32&quot;]">Copy fix</button>
+          </div>
+          <pre><code id="code-0-5-0" class="language-html">&lt;img src=&quot;images/harbor-and-bean-logo.svg&quot; width=&quot;32&quot; height=&quot;32&quot; alt=&quot;TODO: Describe this image (for example: Harbor and bean logo)&quot;&gt;</code></pre>
+        </div>
+      </div>
+      <ul class="notes"><li>Replace the TODO with a concise description (usually 5–15 words).</li><li>Do not start with &quot;image of&quot; or &quot;picture of&quot; — screen readers already announce that.</li><li>If the image is purely decorative, use alt=&quot;&quot; so assistive technology skips it.</li><li>For charts or infographics, put the key takeaway in alt and repeat the full data nearby.</li><li>If the image is a logo, use the company name followed by &quot;logo&quot; (for example, alt=&quot;Acme logo&quot;).</li></ul>
+    </div>
+    <div class="node">
+      <div class="node-head">
+        <div class="node-selector"><span>Element</span><code>.hero-img</code></div>
+        <span class="confidence confidence-medium">Review wording</span>
+      </div>
+      <p class="fix-explanation">Images that convey information need a short text alternative. Replace the placeholder with the purpose of the image, not a literal description of every pixel.</p>
+      <div class="diff">
+        <div class="panel">
+          <div class="panel-head"><span>Before</span></div>
+          <pre><code class="language-html">&lt;img class=&quot;hero-img&quot; src=&quot;images/hero-pour-over-coffee.svg&quot; width=&quot;620&quot; height=&quot;440&quot;&gt;</code></pre>
+        </div>
+        <div class="panel panel-fix">
+          <div class="panel-head">
+            <span>After</span>
+            <button class="copy-btn" type="button" data-copy="code-0-5-1" aria-label="Copy fix for .hero-img">Copy fix</button>
+          </div>
+          <pre><code id="code-0-5-1" class="language-html">&lt;img class=&quot;hero-img&quot; src=&quot;images/hero-pour-over-coffee.svg&quot; width=&quot;620&quot; height=&quot;440&quot; alt=&quot;TODO: Describe this image (for example: Hero pour over coffee)&quot;&gt;</code></pre>
+        </div>
+      </div>
+      <ul class="notes"><li>Replace the TODO with a concise description (usually 5–15 words).</li><li>Do not start with &quot;image of&quot; or &quot;picture of&quot; — screen readers already announce that.</li><li>If the image is purely decorative, use alt=&quot;&quot; so assistive technology skips it.</li><li>For charts or infographics, put the key takeaway in alt and repeat the full data nearby.</li><li>If the image is a logo, use the company name followed by &quot;logo&quot; (for example, alt=&quot;Acme logo&quot;).</li></ul>
+    </div>
+    <div class="node">
+      <div class="node-head">
+        <div class="node-selector"><span>Element</span><code>article:nth-child(1) &gt; img[width=&quot;320&quot;][height=&quot;260&quot;]</code></div>
+        <span class="confidence confidence-medium">Review wording</span>
+      </div>
+      <p class="fix-explanation">Images that convey information need a short text alternative. Replace the placeholder with the purpose of the image, not a literal description of every pixel.</p>
+      <div class="diff">
+        <div class="panel">
+          <div class="panel-head"><span>Before</span></div>
+          <pre><code class="language-html">&lt;img src=&quot;images/ethiopia-yirgacheffe-bag.svg&quot; width=&quot;320&quot; height=&quot;260&quot;&gt;</code></pre>
+        </div>
+        <div class="panel panel-fix">
+          <div class="panel-head">
+            <span>After</span>
+            <button class="copy-btn" type="button" data-copy="code-0-5-2" aria-label="Copy fix for article:nth-child(1) &gt; img[width=&quot;320&quot;][height=&quot;260&quot;]">Copy fix</button>
+          </div>
+          <pre><code id="code-0-5-2" class="language-html">&lt;img src=&quot;images/ethiopia-yirgacheffe-bag.svg&quot; width=&quot;320&quot; height=&quot;260&quot; alt=&quot;TODO: Describe this image (for example: Ethiopia yirgacheffe bag)&quot;&gt;</code></pre>
+        </div>
+      </div>
+      <ul class="notes"><li>Replace the TODO with a concise description (usually 5–15 words).</li><li>Do not start with &quot;image of&quot; or &quot;picture of&quot; — screen readers already announce that.</li><li>If the image is purely decorative, use alt=&quot;&quot; so assistive technology skips it.</li><li>For charts or infographics, put the key takeaway in alt and repeat the full data nearby.</li><li>If the image is a logo, use the company name followed by &quot;logo&quot; (for example, alt=&quot;Acme logo&quot;).</li></ul>
+    </div></div>
+    </article>
+    <article class="violation" data-violation data-severity="critical" data-search="label form elements must have labels ensure every form element has a label add a label to this input input[type=&quot;search&quot;] the generated id &quot;eaa-search-ce345a&quot; is stable for this element; reuse it in your markup. if the field already has an id, keep it — the label uses the existing value. a visible &lt;label&gt; benefits everyone; aria-label should be a fallback, not the default. add a label to this input input[type=&quot;email&quot;] the generated id &quot;eaa-email-1hmfaa&quot; is stable for this element; reuse it in your markup. if the field already has an id, keep it — the label uses the existing value. a visible &lt;label&gt; benefits everyone; aria-label should be a fallback, not the default.">
+      <header class="violation-head">
+        <div class="badges">
+          <span class="badge badge-critical">Critical</span>
+          <span class="rule-id">label</span>
+        </div>
+        <h3>Form elements must have labels</h3>
+        <p class="violation-desc">Ensure every form element has a label</p>
+        <div class="violation-meta">
+          <div class="tags"><span class="tag">WCAG 2.0 A</span><span class="tag">WCAG 4.1.2</span></div>
+          <a class="docs-link" href="https://dequeuniversity.com/rules/axe/4.14/label?application=playwright" target="_blank" rel="noopener noreferrer">Rule documentation <span aria-hidden="true">↗</span></a>
+        </div>
+      </header>
+      <div class="nodes">
+    <div class="node">
+      <div class="node-head">
+        <div class="node-selector"><span>Element</span><code>input[type=&quot;search&quot;]</code></div>
+        <span class="confidence confidence-high">Auto-fix</span>
+      </div>
+      <p class="fix-explanation">The input has no programmatic label. A &lt;label for=&quot;...&quot;&gt; linked to the field id gives screen-reader and voice-control users a reliable name.</p>
+      <div class="diff">
+        <div class="panel">
+          <div class="panel-head"><span>Before</span></div>
+          <pre><code class="language-html">&lt;input type=&quot;search&quot; name=&quot;q&quot;&gt;</code></pre>
+        </div>
+        <div class="panel panel-fix">
+          <div class="panel-head">
+            <span>After</span>
+            <button class="copy-btn" type="button" data-copy="code-0-6-0" aria-label="Copy fix for input[type=&quot;search&quot;]">Copy fix</button>
+          </div>
+          <pre><code id="code-0-6-0" class="language-html">&lt;label for=&quot;eaa-search-ce345a&quot;&gt;Search&lt;/label&gt;
+&lt;input type=&quot;search&quot; name=&quot;q&quot; id=&quot;eaa-search-ce345a&quot;&gt;</code></pre>
+        </div>
+      </div>
+      <ul class="notes"><li>The generated id &quot;eaa-search-ce345a&quot; is stable for this element; reuse it in your markup.</li><li>If the field already has an id, keep it — the label uses the existing value.</li><li>A visible &lt;label&gt; benefits everyone; aria-label should be a fallback, not the default.</li></ul>
+    </div>
+    <div class="node">
+      <div class="node-head">
+        <div class="node-selector"><span>Element</span><code>input[type=&quot;email&quot;]</code></div>
+        <span class="confidence confidence-high">Auto-fix</span>
+      </div>
+      <p class="fix-explanation">The input has no programmatic label. A &lt;label for=&quot;...&quot;&gt; linked to the field id gives screen-reader and voice-control users a reliable name.</p>
+      <div class="diff">
+        <div class="panel">
+          <div class="panel-head"><span>Before</span></div>
+          <pre><code class="language-html">&lt;input type=&quot;email&quot; name=&quot;email&quot; autocomplete=&quot;email&quot;&gt;</code></pre>
+        </div>
+        <div class="panel panel-fix">
+          <div class="panel-head">
+            <span>After</span>
+            <button class="copy-btn" type="button" data-copy="code-0-6-1" aria-label="Copy fix for input[type=&quot;email&quot;]">Copy fix</button>
+          </div>
+          <pre><code id="code-0-6-1" class="language-html">&lt;label for=&quot;eaa-email-1hmfaa&quot;&gt;Email&lt;/label&gt;
+&lt;input type=&quot;email&quot; name=&quot;email&quot; autocomplete=&quot;email&quot; id=&quot;eaa-email-1hmfaa&quot;&gt;</code></pre>
+        </div>
+      </div>
+      <ul class="notes"><li>The generated id &quot;eaa-email-1hmfaa&quot; is stable for this element; reuse it in your markup.</li><li>If the field already has an id, keep it — the label uses the existing value.</li><li>A visible &lt;label&gt; benefits everyone; aria-label should be a fallback, not the default.</li></ul>
+    </div></div>
+    </article>
+    <article class="violation" data-violation data-severity="serious" data-search="link-name links must have discernible text ensure links have discernible text give this link an accessible name #cart-link confirm the inferred label matches what the control actually does. visible text is better than aria-label when the design allows it; use a visually-hidden span if needed. mark decorative icon fonts / svgs inside the control with aria-hidden=&quot;true&quot;.">
+      <header class="violation-head">
+        <div class="badges">
+          <span class="badge badge-serious">Serious</span>
+          <span class="rule-id">link-name</span>
+        </div>
+        <h3>Links must have discernible text</h3>
+        <p class="violation-desc">Ensure links have discernible text</p>
+        <div class="violation-meta">
+          <div class="tags"><span class="tag">WCAG 2.0 A</span><span class="tag">WCAG 2.4.4</span><span class="tag">WCAG 4.1.2</span></div>
+          <a class="docs-link" href="https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright" target="_blank" rel="noopener noreferrer">Rule documentation <span aria-hidden="true">↗</span></a>
+        </div>
+      </header>
+      <div class="nodes">
+    <div class="node">
+      <div class="node-head">
+        <div class="node-selector"><span>Element</span><code>#cart-link</code></div>
+        <span class="confidence confidence-medium">Review wording</span>
+      </div>
+      <p class="fix-explanation">The link has no text or ARIA name. The inferred name &quot;Shopping cart&quot; comes from its icon, class, id or href. Apply the attribute and adjust the wording if needed.</p>
+      <div class="diff">
+        <div class="panel">
+          <div class="panel-head"><span>Before</span></div>
+          <pre><code class="language-html">&lt;a class=&quot;icon-btn cart-link&quot; id=&quot;cart-link&quot; href=&quot;/cart&quot;&gt;</code></pre>
+        </div>
+        <div class="panel panel-fix">
+          <div class="panel-head">
+            <span>After</span>
+            <button class="copy-btn" type="button" data-copy="code-0-7-0" aria-label="Copy fix for #cart-link">Copy fix</button>
+          </div>
+          <pre><code id="code-0-7-0" class="language-html">&lt;a class=&quot;icon-btn cart-link&quot; id=&quot;cart-link&quot; href=&quot;/cart&quot; aria-label=&quot;Shopping cart&quot;&gt;
+        &lt;svg class=&quot;icon&quot; viewBox=&quot;0 0 24 24&quot; aria-hidden=&quot;true&quot;&gt;&lt;circle cx=&quot;9&quot; cy=&quot;20&quot; r=&quot;1.4&quot;&gt;&lt;/circle&gt;&lt;circle cx=&quot;18&quot; cy=&quot;20&quot; r=&quot;1.4&quot;&gt;&lt;/circle&gt;&lt;path d=&quot;M3 4h2l2.4 11h11.2l2-8H7&quot;&gt;&lt;/path&gt;&lt;/svg&gt;
+      &lt;/a&gt;</code></pre>
+        </div>
+      </div>
+      <ul class="notes"><li>Confirm the inferred label matches what the control actually does.</li><li>Visible text is better than aria-label when the design allows it; use a visually-hidden span if needed.</li><li>Mark decorative icon fonts / SVGs inside the control with aria-hidden=&quot;true&quot;.</li></ul>
+    </div></div>
+    </article>
+    <article class="violation" data-violation data-severity="moderate" data-search="meta-viewport zooming and scaling must not be disabled ensure &lt;meta name=&quot;viewport&quot;&gt; does not disable text scaling and zooming allow users to zoom meta[name=&quot;viewport&quot;] never use user-scalable=no or maximum-scale=1 on a responsive site. test at 200% and 400% zoom.">
+      <header class="violation-head">
+        <div class="badges">
+          <span class="badge badge-moderate">Moderate</span>
+          <span class="rule-id">meta-viewport</span>
+        </div>
+        <h3>Zooming and scaling must not be disabled</h3>
+        <p class="violation-desc">Ensure &lt;meta name=&quot;viewport&quot;&gt; does not disable text scaling and zooming</p>
+        <div class="violation-meta">
+          <div class="tags"><span class="tag">WCAG 2.0 AA</span><span class="tag">WCAG 1.4.4</span></div>
+          <a class="docs-link" href="https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=playwright" target="_blank" rel="noopener noreferrer">Rule documentation <span aria-hidden="true">↗</span></a>
+        </div>
+      </header>
+      <div class="nodes">
+    <div class="node">
+      <div class="node-head">
+        <div class="node-selector"><span>Element</span><code>meta[name=&quot;viewport&quot;]</code></div>
+        <span class="confidence confidence-high">Auto-fix</span>
+      </div>
+      <p class="fix-explanation">Disabling pinch-zoom or capping maximum-scale prevents low-vision users from enlarging content. Keep user-scalable and set maximum-scale to 5 or higher.</p>
+      <div class="diff">
+        <div class="panel">
+          <div class="panel-head"><span>Before</span></div>
+          <pre><code class="language-html">&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no&quot;&gt;</code></pre>
+        </div>
+        <div class="panel panel-fix">
+          <div class="panel-head">
+            <span>After</span>
+            <button class="copy-btn" type="button" data-copy="code-0-8-0" aria-label="Copy fix for meta[name=&quot;viewport&quot;]">Copy fix</button>
+          </div>
+          <pre><code id="code-0-8-0" class="language-html">&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;</code></pre>
+        </div>
+      </div>
+      <ul class="notes"><li>Never use user-scalable=no or maximum-scale=1 on a responsive site.</li><li>Test at 200% and 400% zoom.</li></ul>
+    </div></div>
+    </article>
+    <article class="violation" data-violation data-severity="critical" data-search="select-name select element must have an accessible name ensure select element has an accessible name add a label to this select select the generated id &quot;eaa-roast-137ha8&quot; is stable for this element; reuse it in your markup. if the field already has an id, keep it — the label uses the existing value. a visible &lt;label&gt; benefits everyone; aria-label should be a fallback, not the default. for a &lt;select&gt;, the label element must reference the select id exactly as shown.">
+      <header class="violation-head">
+        <div class="badges">
+          <span class="badge badge-critical">Critical</span>
+          <span class="rule-id">select-name</span>
+        </div>
+        <h3>Select element must have an accessible name</h3>
+        <p class="violation-desc">Ensure select element has an accessible name</p>
+        <div class="violation-meta">
+          <div class="tags"><span class="tag">WCAG 2.0 A</span><span class="tag">WCAG 4.1.2</span></div>
+          <a class="docs-link" href="https://dequeuniversity.com/rules/axe/4.14/select-name?application=playwright" target="_blank" rel="noopener noreferrer">Rule documentation <span aria-hidden="true">↗</span></a>
+        </div>
+      </header>
+      <div class="nodes">
+    <div class="node">
+      <div class="node-head">
+        <div class="node-selector"><span>Element</span><code>select</code></div>
+        <span class="confidence confidence-high">Auto-fix</span>
+      </div>
+      <p class="fix-explanation">The select has no programmatic label. A &lt;label for=&quot;...&quot;&gt; linked to the field id gives screen-reader and voice-control users a reliable name.</p>
+      <div class="diff">
+        <div class="panel">
+          <div class="panel-head"><span>Before</span></div>
+          <pre><code class="language-html">&lt;select name=&quot;roast&quot;&gt;
+              &lt;option value=&quot;&quot;&gt;Choose a roast&lt;/option&gt;
+              &lt;option value=&quot;light&quot;&gt;Light&lt;/option&gt;
+              &lt;option value=&quot;medium&quot;&gt;Medium&lt;/option&gt;
+              &lt;option value=&quot;dark&quot;&gt;Dark&lt;/option&gt;
+            &lt;/select&gt;</code></pre>
+        </div>
+        <div class="panel panel-fix">
+          <div class="panel-head">
+            <span>After</span>
+            <button class="copy-btn" type="button" data-copy="code-0-9-0" aria-label="Copy fix for select">Copy fix</button>
+          </div>
+          <pre><code id="code-0-9-0" class="language-html">&lt;label for=&quot;eaa-roast-137ha8&quot;&gt;Roast&lt;/label&gt;
+&lt;select name=&quot;roast&quot; id=&quot;eaa-roast-137ha8&quot;&gt;
+              &lt;option value=&quot;&quot;&gt;Choose a roast&lt;/option&gt;
+              &lt;option value=&quot;light&quot;&gt;Light&lt;/option&gt;
+              &lt;option value=&quot;medium&quot;&gt;Medium&lt;/option&gt;
+              &lt;option value=&quot;dark&quot;&gt;Dark&lt;/option&gt;
+            &lt;/select&gt;</code></pre>
+        </div>
+      </div>
+      <ul class="notes"><li>The generated id &quot;eaa-roast-137ha8&quot; is stable for this element; reuse it in your markup.</li><li>If the field already has an id, keep it — the label uses the existing value.</li><li>A visible &lt;label&gt; benefits everyone; aria-label should be a fallback, not the default.</li><li>For a &lt;select&gt;, the label element must reference the select id exactly as shown.</li></ul>
+    </div></div>
+    </article></div>
+    </section>
+
+    <div class="sr-only" id="copy-live" aria-live="polite"></div>
+  </main>
+
+  <footer class="footer">
+    <div class="card">
+      <strong>About this report</strong>
+      <p>The European Accessibility Act (Directive (EU) 2019/882) applies from 28 June 2025. It references EN 301 549, which incorporates WCAG 2.1 Level AA. Automated checks cover only part of WCAG; combine this report with manual and assistive-technology testing.</p>
+      <p>Generated by EAA-Fixer v1.0.2. Automated testing cannot prove legal compliance; manual keyboard, zoom, screen-reader and cognitive testing are still required. This report is not legal advice.</p>
+    </div>
+  </footer>
+
+  <script>window.__EAA_REPORT__ = {"targetUrl":"http://127.0.0.1:8765/demo/","scannedAt":"2026-12-19T18:21:17.048Z","durationMs":2316,"pages":[{"url":"http://127.0.0.1:8765/demo/","finalUrl":"http://127.0.0.1:8765/demo/","title":"","status":200,"scannedAt":"2026-12-19T18:21:14.936Z","score":59,"violations":[{"id":"button-name","impact":"critical","description":"Ensure buttons have discernible text","help":"Buttons must have discernible text","helpUrl":"https://dequeuniversity.com/rules/axe/4.14/button-name?application=playwright","tags":["cat.name-role-value","wcag2a","wcag412","section508","section508.22.a","TTv5","TT6.a","EN-301-549","EN-9.4.1.2","ACT","RGAAv4","RGAA-11.9.1"],"nodes":[{"html":"\u003cbutton class=\"icon-btn menu-toggle\" id=\"open-menu\" type=\"button\"\u003e\n        \u003csvg class=\"icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"\u003e\u003cpath d=\"M4 7h16M4 12h16M4 17h16\"\u003e\u003c/path\u003e\u003c/svg\u003e\n      \u003c/button\u003e","target":["#open-menu"],"impact":"critical","failureSummary":"Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) \u003clabel\u003e\n  Element does not have an explicit \u003clabel\u003e\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"","data":{"messageKey":"noAttr"}},{"html":"\u003cbutton class=\"icon-btn search-btn\" type=\"submit\"\u003e\n                \u003csvg class=\"icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"\u003e\u003ccircle cx=\"11\" cy=\"11\" r=\"7\"\u003e\u003c/circle\u003e\u003cpath d=\"m20 20-3.5-3.5\"\u003e\u003c/path\u003e\u003c/svg\u003e\n              \u003c/button\u003e","target":[".search-btn"],"impact":"critical","failureSummary":"Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) \u003clabel\u003e\n  Element does not have an explicit \u003clabel\u003e\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"","data":{"messageKey":"noAttr"}}]},{"id":"color-contrast","impact":"serious","description":"Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds","help":"Elements must meet minimum color contrast ratio thresholds","helpUrl":"https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright","tags":["cat.color","wcag2aa","wcag143","TTv5","TT13.c","EN-301-549","EN-9.1.4.3","ACT","RGAAv4","RGAA-3.2.1"],"nodes":[{"html":"\u003cp class=\"tagline\"\u003eSingle-origin beans roasted every Tuesday and delivered to your door within 48 hours.\u003c/p\u003e","target":[".tagline"],"impact":"serious","failureSummary":"Fix any of the following:\n  Element has insufficient color contrast of 2.2 (foreground color: #b3aaa0, background color: #fffaf5, font size: 13.5pt (18px), font weight: normal). Expected contrast ratio of 4.5:1","data":{"fgColor":"#b3aaa0","bgColor":"#fffaf5","contrastRatio":2.2,"fontSize":"13.5pt (18px)","fontWeight":"normal","messageKey":null,"expectedContrastRatio":"4.5:1"}},{"html":"\u003cp class=\"note\"\u003eFloral, bright and tea-like with a lemon finish.\u003c/p\u003e","target":["article:nth-child(1) \u003e .note"],"impact":"serious","failureSummary":"Fix any of the following:\n  Element has insufficient color contrast of 2.28 (foreground color: #b3aaa0, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1","data":{"fgColor":"#b3aaa0","bgColor":"#ffffff","contrastRatio":2.28,"fontSize":"12.0pt (16px)","fontWeight":"normal","messageKey":null,"expectedContrastRatio":"4.5:1"}},{"html":"\u003cp class=\"price\"\u003e€14.90\u003c/p\u003e","target":[".price"],"impact":"serious","failureSummary":"Fix any of the following:\n  Element has insufficient color contrast of 2.28 (foreground color: #b3aaa0, background color: #ffffff, font size: 18.0pt (24px), font weight: bold). Expected contrast ratio of 3:1","data":{"fgColor":"#b3aaa0","bgColor":"#ffffff","contrastRatio":2.28,"fontSize":"18.0pt (24px)","fontWeight":"bold","messageKey":null,"expectedContrastRatio":"3:1"}},{"html":"\u003cp class=\"note\"\u003eDark chocolate, toasted hazelnut and a syrupy body.\u003c/p\u003e","target":["article:nth-child(2) \u003e .note"],"impact":"serious","failureSummary":"Fix any of the following:\n  Element has insufficient color contrast of 2.28 (foreground color: #b3aaa0, background color: #ffffff, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1","data":{"fgColor":"#b3aaa0","bgColor":"#ffffff","contrastRatio":2.28,"fontSize":"12.0pt (16px)","fontWeight":"normal","messageKey":null,"expectedContrastRatio":"4.5:1"}},{"html":"\u003cp class=\"footer-note\"\u003e© 2026 Harbor \u0026amp; Bean Roastery · 12 Quay Street\u003c/p\u003e","target":[".footer-note"],"impact":"serious","failureSummary":"Fix any of the following:\n  Element has insufficient color contrast of 2.2 (foreground color: #b3aaa0, background color: #fffaf5, font size: 12.0pt (16px), font weight: normal). Expected contrast ratio of 4.5:1","data":{"fgColor":"#b3aaa0","bgColor":"#fffaf5","contrastRatio":2.2,"fontSize":"12.0pt (16px)","fontWeight":"normal","messageKey":null,"expectedContrastRatio":"4.5:1"}}]},{"id":"document-title","impact":"serious","description":"Ensure each HTML document contains a non-empty \u003ctitle\u003e element","help":"Documents must have \u003ctitle\u003e element to aid in navigation","helpUrl":"https://dequeuniversity.com/rules/axe/4.14/document-title?application=playwright","tags":["cat.text-alternatives","wcag2a","wcag242","TTv5","TT12.a","EN-301-549","EN-9.2.4.2","ACT","RGAAv4","RGAA-8.5.1"],"nodes":[{"html":"\u003chtml\u003e\u003chead\u003e\n  \u003cmeta charset=\"utf-8\"\u003e\n  \u003cmeta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no\"\u003e\n  \u003cstyle\u003e\n    * { box-sizing: border-box; }\n    body { margin: 0; font-family: system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif; color: #1c1917; background: #fffaf5; line-height: 1.55; }\n    .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }\n    header { border-bottom: 1px solid #eadfd3; background: #fffdfa; }\n    .nav { display: flex; align-items: center; gap: 14px; padding: 16px 0; }\n    .logo { display: inline-flex; align-items: center; gap: 10px; color: #1c1917; text-decoration: none; font-weight: 800; font-size: 20px; margin-right: auto; }\n    .icon-btn { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border: 1px solid #d6c7b8; border-radius: 10px; background: #fff; color: #1c1917; cursor: pointer; text-decoration: none; }\n    .icon { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }\n    .hero { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 36px; align-items: center; padding: 52px 0 40px; }\n    h1 { font-size: 42px; line-height: 1.12; margin: 0 0 14px; letter-spacing: -0.02em; }\n    .tagline { font-size: 18px; color: #b3aaa0; margin: 0 0 26px; max-width: 46ch; }\n    .btn { display: inline-block; background: #7c2d12; color: #fff; text-decoration: none; font-weight: 700; padding: 13px 22px; border-radius: 10px; }\n    .btn:hover { background: #6b2410; }\n    .hero-img { width: 100%; height: auto; border-radius: 18px; display: block; }\n    section { padding: 30px 0; }\n    h2 { font-size: 28px; margin: 0 0 18px; letter-spacing: -0.01em; }\n    .tools { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px; margin-bottom: 28px; }\n    .field { display: flex; flex-direction: column; gap: 6px; }\n    .field-label { font-size: 13px; font-weight: 700; color: #44403c; }\n    .field-row { display: flex; gap: 8px; }\n    .field-row input { flex: 1; min-width: 0; }\n    .tools .field { min-width: 0; }\n    .field input, .field select { width: 100%; font: inherit; padding: 12px 14px; border: 1px solid #d6c7b8; border-radius: 10px; background: #fff; color: #1c1917; }\n    .product-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }\n    .product { border: 1px solid #eadfd3; border-radius: 16px; background: #fff; padding: 16px; }\n    .product img { width: 100%; height: 220px; object-fit: contain; display: block; margin-bottom: 12px; }\n    .product h3 { margin: 0 0 6px; font-size: 20px; }\n    .product .note { color: #b3aaa0; margin: 0 0 10px; }\n    .price { color: #b3aaa0; font-size: 24px; font-weight: 700; margin: 0 0 12px; }\n    .product a { color: #7c2d12; font-weight: 700; }\n    iframe { border: 1px solid #eadfd3; border-radius: 14px; display: block; width: 100%; height: 220px; background: #f5eee6; }\n    footer { border-top: 1px solid #eadfd3; margin-top: 30px; padding: 26px 0 40px; }\n    .footer-note { color: #b3aaa0; margin: 0; }\n    @media (max-width: 760px) { .hero, .product-grid { grid-template-columns: 1fr; } .tools { grid-template-columns: 1fr; } }\n  \u003c/style\u003e\n\u003c/head\u003e\n\u003cbody\u003e\n  \u003cheader\u003e\n    \u003cdiv class=\"wrap nav\"\u003e\n      \u003ca class=\"logo\" href=\"#top\"\u003e\n        \u003cimg src=\"images/harbor-and-bean-logo.svg\" width=\"32\" height=\"32\"\u003e\n        Harbor \u0026amp; Bean\n      \u003c/a\u003e\n      \u003cbutton class=\"icon-btn menu-toggle\" id=\"open-menu\" type=\"button\"\u003e\n        \u003csvg class=\"icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"\u003e\u003cpath d=\"M4 7h16M4 12h16M4 17h16\"\u003e\u003c/path\u003e\u003c/svg\u003e\n      \u003c/button\u003e\n      \u003ca class=\"icon-btn cart-link\" id=\"cart-link\" href=\"/cart\"\u003e\n        \u003csvg class=\"icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"\u003e\u003ccircle cx=\"9\" cy=\"20\" r=\"1.4\"\u003e\u003c/circle\u003e\u003ccircle cx=\"18\" cy=\"20\" r=\"1.4\"\u003e\u003c/circle\u003e\u003cpath d=\"M3 4h2l2.4 11h11.2l2-8H7\"\u003e\u003c/path\u003e\u003c/svg\u003e\n      \u003c/a\u003e\n    \u003c/div\u003e\n  \u003c/header\u003e\n\n  \u003cmain id=\"top\"\u003e\n    \u003cdiv class=\"wrap\"\u003e\n      \u003csection class=\"hero\"\u003e\n        \u003cdiv\u003e\n          \u003ch1\u003eSmall-batch coffee, roasted on the harbour\u003c/h1\u003e\n          \u003cp class=\"tagline\"\u003eSingle-origin beans roasted every Tuesday and delivered to your door within 48 hours.\u003c/p\u003e\n          \u003ca class=\"btn\" href=\"#shop\"\u003eShop this week's roast\u003c/a\u003e\n        \u003c/div\u003e\n        \u003cimg class=\"hero-img\" src=\"images/hero-pour-over-coffee.svg\" width=\"620\" height=\"440\"\u003e\n      \u003c/section\u003e\n\n      \u003csection id=\"shop\"\u003e\n        \u003ch2\u003eFind your roast\u003c/h2\u003e\n        \u003cform class=\"tools\" action=\"#\" method=\"get\"\u003e\n          \u003cdiv class=\"field field-search\"\u003e\n            \u003cspan class=\"field-label\"\u003eSearch coffee\u003c/span\u003e\n            \u003cdiv class=\"field-row\"\u003e\n              \u003cinput type=\"search\" name=\"q\"\u003e\n              \u003cbutton class=\"icon-btn search-btn\" type=\"submit\"\u003e\n                \u003csvg class=\"icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"\u003e\u003ccircle cx=\"11\" cy=\"11\" r=\"7\"\u003e\u003c/circle\u003e\u003cpath d=\"m20 20-3.5-3.5\"\u003e\u003c/path\u003e\u003c/svg\u003e\n              \u003c/button\u003e\n            \u003c/div\u003e\n          \u003c/div\u003e\n          \u003cdiv class=\"field\"\u003e\n            \u003cspan class=\"field-label\"\u003eRoast level\u003c/span\u003e\n            \u003cselect name=\"roast\"\u003e\n              \u003coption value=\"\"\u003eChoose a roast\u003c/option\u003e\n              \u003coption value=\"light\"\u003eLight\u003c/option\u003e\n              \u003coption value=\"medium\"\u003eMedium\u003c/option\u003e\n              \u003coption value=\"dark\"\u003eDark\u003c/option\u003e\n            \u003c/select\u003e\n          \u003c/div\u003e\n          \u003cdiv class=\"field\"\u003e\n            \u003cspan class=\"field-label\"\u003eEmail for roast alerts\u003c/span\u003e\n            \u003cinput type=\"email\" name=\"email\" autocomplete=\"email\"\u003e\n          \u003c/div\u003e\n        \u003c/form\u003e\n\n        \u003cdiv class=\"product-grid\"\u003e\n          \u003carticle class=\"product\"\u003e\n            \u003cimg src=\"images/ethiopia-yirgacheffe-bag.svg\" width=\"320\" height=\"260\"\u003e\n            \u003ch3\u003eEthiopia Yirgacheffe\u003c/h3\u003e\n            \u003cp class=\"note\"\u003eFloral, bright and tea-like with a lemon finish.\u003c/p\u003e\n            \u003cp class=\"price\"\u003e€14.90\u003c/p\u003e\n            \u003ca href=\"/products/ethiopia-yirgacheffe\"\u003eView product\u003c/a\u003e\n          \u003c/article\u003e\n          \u003carticle class=\"product\"\u003e\n            \u003cimg src=\"images/harbour-espresso-blend.svg\" width=\"320\" height=\"260\" alt=\"Bag of Harbour Espresso Blend coffee\"\u003e\n            \u003ch3\u003eHarbour Espresso Blend\u003c/h3\u003e\n            \u003cp class=\"note\"\u003eDark chocolate, toasted hazelnut and a syrupy body.\u003c/p\u003e\n            \u003cp\u003e€13.50\u003c/p\u003e\n            \u003ca href=\"/products/harbour-espresso-blend\"\u003eView product\u003c/a\u003e\n          \u003c/article\u003e\n        \u003c/div\u003e\n      \u003c/section\u003e\n\n      \u003csection\u003e\n        \u003ch2\u003eVisit the roastery\u003c/h2\u003e\n        \u003ciframe src=\"map.html\" width=\"100%\" height=\"220\"\u003e\u003c/iframe\u003e\n      \u003c/section\u003e\n    \u003c/div\u003e\n  \u003c/main\u003e\n\n  \u003cfooter\u003e\n    \u003cdiv class=\"wrap\"\u003e\n      \u003cp class=\"footer-note\"\u003e© 2026 Harbor \u0026amp; Bean Roastery · 12 Quay Street\u003c/p\u003e\n    \u003c/div\u003e\n  \u003c/footer\u003e\n\n\n\u003c/body\u003e\u003c/html\u003e","target":["html"],"impact":"serious","failureSummary":"Fix any of the following:\n  Document does not have a non-empty \u003ctitle\u003e element"}]},{"id":"frame-title","impact":"serious","description":"Ensure \u003ciframe\u003e and \u003cframe\u003e elements have an accessible name","help":"Frames must have an accessible name","helpUrl":"https://dequeuniversity.com/rules/axe/4.14/frame-title?application=playwright","tags":["cat.text-alternatives","wcag2a","wcag412","section508","section508.22.i","TTv5","TT12.d","EN-301-549","EN-9.4.1.2","RGAAv4","RGAA-2.1.1"],"nodes":[{"html":"\u003ciframe src=\"map.html\" width=\"100%\" height=\"220\"\u003e\u003c/iframe\u003e","target":["iframe"],"impact":"serious","failureSummary":"Fix any of the following:\n  Element has no title attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"","data":{"messageKey":"noAttr"}}]},{"id":"html-has-lang","impact":"serious","description":"Ensure every HTML document has a lang attribute","help":"\u003chtml\u003e element must have a lang attribute","helpUrl":"https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=playwright","tags":["cat.language","wcag2a","wcag311","TTv5","TT11.a","EN-301-549","EN-9.3.1.1","ACT","RGAAv4","RGAA-8.3.1"],"nodes":[{"html":"\u003chtml\u003e\u003chead\u003e\n  \u003cmeta charset=\"utf-8\"\u003e\n  \u003cmeta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no\"\u003e\n  \u003cstyle\u003e\n    * { box-sizing: border-box; }\n    body { margin: 0; font-family: system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif; color: #1c1917; background: #fffaf5; line-height: 1.55; }\n    .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }\n    header { border-bottom: 1px solid #eadfd3; background: #fffdfa; }\n    .nav { display: flex; align-items: center; gap: 14px; padding: 16px 0; }\n    .logo { display: inline-flex; align-items: center; gap: 10px; color: #1c1917; text-decoration: none; font-weight: 800; font-size: 20px; margin-right: auto; }\n    .icon-btn { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border: 1px solid #d6c7b8; border-radius: 10px; background: #fff; color: #1c1917; cursor: pointer; text-decoration: none; }\n    .icon { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }\n    .hero { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 36px; align-items: center; padding: 52px 0 40px; }\n    h1 { font-size: 42px; line-height: 1.12; margin: 0 0 14px; letter-spacing: -0.02em; }\n    .tagline { font-size: 18px; color: #b3aaa0; margin: 0 0 26px; max-width: 46ch; }\n    .btn { display: inline-block; background: #7c2d12; color: #fff; text-decoration: none; font-weight: 700; padding: 13px 22px; border-radius: 10px; }\n    .btn:hover { background: #6b2410; }\n    .hero-img { width: 100%; height: auto; border-radius: 18px; display: block; }\n    section { padding: 30px 0; }\n    h2 { font-size: 28px; margin: 0 0 18px; letter-spacing: -0.01em; }\n    .tools { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px; margin-bottom: 28px; }\n    .field { display: flex; flex-direction: column; gap: 6px; }\n    .field-label { font-size: 13px; font-weight: 700; color: #44403c; }\n    .field-row { display: flex; gap: 8px; }\n    .field-row input { flex: 1; min-width: 0; }\n    .tools .field { min-width: 0; }\n    .field input, .field select { width: 100%; font: inherit; padding: 12px 14px; border: 1px solid #d6c7b8; border-radius: 10px; background: #fff; color: #1c1917; }\n    .product-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }\n    .product { border: 1px solid #eadfd3; border-radius: 16px; background: #fff; padding: 16px; }\n    .product img { width: 100%; height: 220px; object-fit: contain; display: block; margin-bottom: 12px; }\n    .product h3 { margin: 0 0 6px; font-size: 20px; }\n    .product .note { color: #b3aaa0; margin: 0 0 10px; }\n    .price { color: #b3aaa0; font-size: 24px; font-weight: 700; margin: 0 0 12px; }\n    .product a { color: #7c2d12; font-weight: 700; }\n    iframe { border: 1px solid #eadfd3; border-radius: 14px; display: block; width: 100%; height: 220px; background: #f5eee6; }\n    footer { border-top: 1px solid #eadfd3; margin-top: 30px; padding: 26px 0 40px; }\n    .footer-note { color: #b3aaa0; margin: 0; }\n    @media (max-width: 760px) { .hero, .product-grid { grid-template-columns: 1fr; } .tools { grid-template-columns: 1fr; } }\n  \u003c/style\u003e\n\u003c/head\u003e\n\u003cbody\u003e\n  \u003cheader\u003e\n    \u003cdiv class=\"wrap nav\"\u003e\n      \u003ca class=\"logo\" href=\"#top\"\u003e\n        \u003cimg src=\"images/harbor-and-bean-logo.svg\" width=\"32\" height=\"32\"\u003e\n        Harbor \u0026amp; Bean\n      \u003c/a\u003e\n      \u003cbutton class=\"icon-btn menu-toggle\" id=\"open-menu\" type=\"button\"\u003e\n        \u003csvg class=\"icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"\u003e\u003cpath d=\"M4 7h16M4 12h16M4 17h16\"\u003e\u003c/path\u003e\u003c/svg\u003e\n      \u003c/button\u003e\n      \u003ca class=\"icon-btn cart-link\" id=\"cart-link\" href=\"/cart\"\u003e\n        \u003csvg class=\"icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"\u003e\u003ccircle cx=\"9\" cy=\"20\" r=\"1.4\"\u003e\u003c/circle\u003e\u003ccircle cx=\"18\" cy=\"20\" r=\"1.4\"\u003e\u003c/circle\u003e\u003cpath d=\"M3 4h2l2.4 11h11.2l2-8H7\"\u003e\u003c/path\u003e\u003c/svg\u003e\n      \u003c/a\u003e\n    \u003c/div\u003e\n  \u003c/header\u003e\n\n  \u003cmain id=\"top\"\u003e\n    \u003cdiv class=\"wrap\"\u003e\n      \u003csection class=\"hero\"\u003e\n        \u003cdiv\u003e\n          \u003ch1\u003eSmall-batch coffee, roasted on the harbour\u003c/h1\u003e\n          \u003cp class=\"tagline\"\u003eSingle-origin beans roasted every Tuesday and delivered to your door within 48 hours.\u003c/p\u003e\n          \u003ca class=\"btn\" href=\"#shop\"\u003eShop this week's roast\u003c/a\u003e\n        \u003c/div\u003e\n        \u003cimg class=\"hero-img\" src=\"images/hero-pour-over-coffee.svg\" width=\"620\" height=\"440\"\u003e\n      \u003c/section\u003e\n\n      \u003csection id=\"shop\"\u003e\n        \u003ch2\u003eFind your roast\u003c/h2\u003e\n        \u003cform class=\"tools\" action=\"#\" method=\"get\"\u003e\n          \u003cdiv class=\"field field-search\"\u003e\n            \u003cspan class=\"field-label\"\u003eSearch coffee\u003c/span\u003e\n            \u003cdiv class=\"field-row\"\u003e\n              \u003cinput type=\"search\" name=\"q\"\u003e\n              \u003cbutton class=\"icon-btn search-btn\" type=\"submit\"\u003e\n                \u003csvg class=\"icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"\u003e\u003ccircle cx=\"11\" cy=\"11\" r=\"7\"\u003e\u003c/circle\u003e\u003cpath d=\"m20 20-3.5-3.5\"\u003e\u003c/path\u003e\u003c/svg\u003e\n              \u003c/button\u003e\n            \u003c/div\u003e\n          \u003c/div\u003e\n          \u003cdiv class=\"field\"\u003e\n            \u003cspan class=\"field-label\"\u003eRoast level\u003c/span\u003e\n            \u003cselect name=\"roast\"\u003e\n              \u003coption value=\"\"\u003eChoose a roast\u003c/option\u003e\n              \u003coption value=\"light\"\u003eLight\u003c/option\u003e\n              \u003coption value=\"medium\"\u003eMedium\u003c/option\u003e\n              \u003coption value=\"dark\"\u003eDark\u003c/option\u003e\n            \u003c/select\u003e\n          \u003c/div\u003e\n          \u003cdiv class=\"field\"\u003e\n            \u003cspan class=\"field-label\"\u003eEmail for roast alerts\u003c/span\u003e\n            \u003cinput type=\"email\" name=\"email\" autocomplete=\"email\"\u003e\n          \u003c/div\u003e\n        \u003c/form\u003e\n\n        \u003cdiv class=\"product-grid\"\u003e\n          \u003carticle class=\"product\"\u003e\n            \u003cimg src=\"images/ethiopia-yirgacheffe-bag.svg\" width=\"320\" height=\"260\"\u003e\n            \u003ch3\u003eEthiopia Yirgacheffe\u003c/h3\u003e\n            \u003cp class=\"note\"\u003eFloral, bright and tea-like with a lemon finish.\u003c/p\u003e\n            \u003cp class=\"price\"\u003e€14.90\u003c/p\u003e\n            \u003ca href=\"/products/ethiopia-yirgacheffe\"\u003eView product\u003c/a\u003e\n          \u003c/article\u003e\n          \u003carticle class=\"product\"\u003e\n            \u003cimg src=\"images/harbour-espresso-blend.svg\" width=\"320\" height=\"260\" alt=\"Bag of Harbour Espresso Blend coffee\"\u003e\n            \u003ch3\u003eHarbour Espresso Blend\u003c/h3\u003e\n            \u003cp class=\"note\"\u003eDark chocolate, toasted hazelnut and a syrupy body.\u003c/p\u003e\n            \u003cp\u003e€13.50\u003c/p\u003e\n            \u003ca href=\"/products/harbour-espresso-blend\"\u003eView product\u003c/a\u003e\n          \u003c/article\u003e\n        \u003c/div\u003e\n      \u003c/section\u003e\n\n      \u003csection\u003e\n        \u003ch2\u003eVisit the roastery\u003c/h2\u003e\n        \u003ciframe src=\"map.html\" width=\"100%\" height=\"220\"\u003e\u003c/iframe\u003e\n      \u003c/section\u003e\n    \u003c/div\u003e\n  \u003c/main\u003e\n\n  \u003cfooter\u003e\n    \u003cdiv class=\"wrap\"\u003e\n      \u003cp class=\"footer-note\"\u003e© 2026 Harbor \u0026amp; Bean Roastery · 12 Quay Street\u003c/p\u003e\n    \u003c/div\u003e\n  \u003c/footer\u003e\n\n\n\u003c/body\u003e\u003c/html\u003e","target":["html"],"impact":"serious","failureSummary":"Fix any of the following:\n  The \u003chtml\u003e element does not have a lang attribute","data":{"messageKey":"noLang"}}]},{"id":"image-alt","impact":"critical","description":"Ensure \u003cimg\u003e elements have alternative text or a role of none or presentation","help":"Images must have alternative text","helpUrl":"https://dequeuniversity.com/rules/axe/4.14/image-alt?application=playwright","tags":["cat.text-alternatives","wcag2a","wcag111","section508","section508.22.a","TTv5","TT7.a","TT7.b","EN-301-549","EN-9.1.1.1","ACT","RGAAv4","RGAA-1.1.1"],"nodes":[{"html":"\u003cimg src=\"images/harbor-and-bean-logo.svg\" width=\"32\" height=\"32\"\u003e","target":["img[width=\"32\"]"],"impact":"critical","failureSummary":"Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"","data":{"messageKey":"noAttr"}},{"html":"\u003cimg class=\"hero-img\" src=\"images/hero-pour-over-coffee.svg\" width=\"620\" height=\"440\"\u003e","target":[".hero-img"],"impact":"critical","failureSummary":"Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"","data":{"messageKey":"noAttr"}},{"html":"\u003cimg src=\"images/ethiopia-yirgacheffe-bag.svg\" width=\"320\" height=\"260\"\u003e","target":["article:nth-child(1) \u003e img[width=\"320\"][height=\"260\"]"],"impact":"critical","failureSummary":"Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"","data":{"messageKey":"noAttr"}}]},{"id":"label","impact":"critical","description":"Ensure every form element has a label","help":"Form elements must have labels","helpUrl":"https://dequeuniversity.com/rules/axe/4.14/label?application=playwright","tags":["cat.forms","wcag2a","wcag412","section508","section508.22.n","TTv5","TT5.c","EN-301-549","EN-9.4.1.2","ACT","RGAAv4","RGAA-11.1.1"],"nodes":[{"html":"\u003cinput type=\"search\" name=\"q\"\u003e","target":["input[type=\"search\"]"],"impact":"critical","failureSummary":"Fix any of the following:\n  Element does not have an implicit (wrapped) \u003clabel\u003e\n  Element does not have an explicit \u003clabel\u003e\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element has no placeholder attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"","data":{"messageKey":"noAttr"}},{"html":"\u003cinput type=\"email\" name=\"email\" autocomplete=\"email\"\u003e","target":["input[type=\"email\"]"],"impact":"critical","failureSummary":"Fix any of the following:\n  Element does not have an implicit (wrapped) \u003clabel\u003e\n  Element does not have an explicit \u003clabel\u003e\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element has no placeholder attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"","data":{"messageKey":"noAttr"}}]},{"id":"link-name","impact":"serious","description":"Ensure links have discernible text","help":"Links must have discernible text","helpUrl":"https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright","tags":["cat.name-role-value","wcag2a","wcag244","wcag412","section508","section508.22.a","TTv5","TT6.a","EN-301-549","EN-9.2.4.4","EN-9.4.1.2","ACT","RGAAv4","RGAA-6.2.1"],"nodes":[{"html":"\u003ca class=\"icon-btn cart-link\" id=\"cart-link\" href=\"/cart\"\u003e\n        \u003csvg class=\"icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"\u003e\u003ccircle cx=\"9\" cy=\"20\" r=\"1.4\"\u003e\u003c/circle\u003e\u003ccircle cx=\"18\" cy=\"20\" r=\"1.4\"\u003e\u003c/circle\u003e\u003cpath d=\"M3 4h2l2.4 11h11.2l2-8H7\"\u003e\u003c/path\u003e\u003c/svg\u003e\n      \u003c/a\u003e","target":["#cart-link"],"impact":"serious","failureSummary":"Fix all of the following:\n  Element is in tab order and does not have accessible text\n\nFix any of the following:\n  Element does not have text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute","data":{"messageKey":"noAttr"}}]},{"id":"meta-viewport","impact":"moderate","description":"Ensure \u003cmeta name=\"viewport\"\u003e does not disable text scaling and zooming","help":"Zooming and scaling must not be disabled","helpUrl":"https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=playwright","tags":["cat.sensory-and-visual-cues","wcag2aa","wcag144","EN-301-549","EN-9.1.4.4","ACT","RGAAv4","RGAA-10.4.2"],"nodes":[{"html":"\u003cmeta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no\"\u003e","target":["meta[name=\"viewport\"]"],"impact":"moderate","failureSummary":"Fix any of the following:\n  maximum-scale=1 on \u003cmeta\u003e tag disables zooming on mobile devices"}]},{"id":"select-name","impact":"critical","description":"Ensure select element has an accessible name","help":"Select element must have an accessible name","helpUrl":"https://dequeuniversity.com/rules/axe/4.14/select-name?application=playwright","tags":["cat.forms","wcag2a","wcag412","section508","section508.22.n","TTv5","TT5.c","EN-301-549","EN-9.4.1.2","ACT","RGAAv4","RGAA-11.1.1"],"nodes":[{"html":"\u003cselect name=\"roast\"\u003e\n              \u003coption value=\"\"\u003eChoose a roast\u003c/option\u003e\n              \u003coption value=\"light\"\u003eLight\u003c/option\u003e\n              \u003coption value=\"medium\"\u003eMedium\u003c/option\u003e\n              \u003coption value=\"dark\"\u003eDark\u003c/option\u003e\n            \u003c/select\u003e","target":["select"],"impact":"critical","failureSummary":"Fix any of the following:\n  Element does not have an implicit (wrapped) \u003clabel\u003e\n  Element does not have an explicit \u003clabel\u003e\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\"","data":{"messageKey":"noAttr"}}]}],"fixes":[{"id":"fix-button-name-0-8797fu","ruleId":"button-name","selector":"#open-menu","impact":"critical","title":"Give this button an accessible name","explanation":"The button has no text or ARIA name. The inferred name \"Open menu\" comes from its icon, class, id or href. Apply the attribute and adjust the wording if needed.","before":"\u003cbutton class=\"icon-btn menu-toggle\" id=\"open-menu\" type=\"button\"\u003e","after":"\u003cbutton class=\"icon-btn menu-toggle\" id=\"open-menu\" type=\"button\" aria-label=\"Open menu\"\u003e\n        \u003csvg class=\"icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"\u003e\u003cpath d=\"M4 7h16M4 12h16M4 17h16\"\u003e\u003c/path\u003e\u003c/svg\u003e\n      \u003c/button\u003e","language":"html","confidence":"medium","notes":["Confirm the inferred label matches what the control actually does.","Visible text is better than aria-label when the design allows it; use a visually-hidden span if needed.","Mark decorative icon fonts / SVGs inside the control with aria-hidden=\"true\"."],"helpUrl":"https://dequeuniversity.com/rules/axe/4.14/button-name?application=playwright","tags":["cat.name-role-value","wcag2a","wcag412","section508","section508.22.a","TTv5","TT6.a","EN-301-549","EN-9.4.1.2","ACT","RGAAv4","RGAA-11.9.1"]},{"id":"fix-button-name-1-1ldbig","ruleId":"button-name","selector":".search-btn","impact":"critical","title":"Give this button an accessible name","explanation":"The button has no text or ARIA name. The inferred name \"Search\" comes from its icon, class, id or href. Apply the attribute and adjust the wording if needed.","before":"\u003cbutton class=\"icon-btn search-btn\" type=\"submit\"\u003e","after":"\u003cbutton class=\"icon-btn search-btn\" type=\"submit\" aria-label=\"Search\"\u003e\n                \u003csvg class=\"icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"\u003e\u003ccircle cx=\"11\" cy=\"11\" r=\"7\"\u003e\u003c/circle\u003e\u003cpath d=\"m20 20-3.5-3.5\"\u003e\u003c/path\u003e\u003c/svg\u003e\n              \u003c/button\u003e","language":"html","confidence":"medium","notes":["Confirm the inferred label matches what the control actually does.","Visible text is better than aria-label when the design allows it; use a visually-hidden span if needed.","Mark decorative icon fonts / SVGs inside the control with aria-hidden=\"true\"."],"helpUrl":"https://dequeuniversity.com/rules/axe/4.14/button-name?application=playwright","tags":["cat.name-role-value","wcag2a","wcag412","section508","section508.22.a","TTv5","TT6.a","EN-301-549","EN-9.4.1.2","ACT","RGAAv4","RGAA-11.9.1"]},{"id":"fix-color-contrast-0-p0gzit","ruleId":"color-contrast","selector":".tagline","impact":"serious","title":"Fix colour contrast on .tagline","explanation":"The text has a contrast ratio of 2.21:1 against its background. WCAG 2.1 AA requires 4.50:1. Replace the colour with #7e7265 (4.52:1).","before":"/* Current: 2.21:1 (needs 4.50:1) */\n.tagline {\n  color: #b3aaa0;\n}","after":"/* Fixed: 4.52:1 (needs 4.50:1) */\n.tagline {\n  color: #7e7265;\n}","language":"css","confidence":"high","notes":["Closest colour found by adjusting lightness only — hue and saturation are preserved.","If the colour is inline, change style=\"color: #b3aaa0\" to style=\"color: #7e7265\".","Check :hover, :focus, :active and visited states for the same text/background pair."],"helpUrl":"https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright","tags":["cat.color","wcag2aa","wcag143","TTv5","TT13.c","EN-301-549","EN-9.1.4.3","ACT","RGAAv4","RGAA-3.2.1"]},{"id":"fix-color-contrast-1-1h3xgz","ruleId":"color-contrast","selector":"article:nth-child(1) \u003e .note","impact":"serious","title":"Fix colour contrast on article:nth-child(1) \u003e .note","explanation":"The text has a contrast ratio of 2.29:1 against its background. WCAG 2.1 AA requires 4.50:1. Replace the colour with #807467 (4.55:1).","before":"/* Current: 2.29:1 (needs 4.50:1) */\narticle:nth-child(1) \u003e .note {\n  color: #b3aaa0;\n}","after":"/* Fixed: 4.55:1 (needs 4.50:1) */\narticle:nth-child(1) \u003e .note {\n  color: #807467;\n}","language":"css","confidence":"high","notes":["Closest colour found by adjusting lightness only — hue and saturation are preserved.","If the colour is inline, change style=\"color: #b3aaa0\" to style=\"color: #807467\".","Check :hover, :focus, :active and visited states for the same text/background pair."],"helpUrl":"https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright","tags":["cat.color","wcag2aa","wcag143","TTv5","TT13.c","EN-301-549","EN-9.1.4.3","ACT","RGAAv4","RGAA-3.2.1"]},{"id":"fix-color-contrast-2-1i3i8e","ruleId":"color-contrast","selector":".price","impact":"serious","title":"Fix colour contrast on .price","explanation":"The text has a contrast ratio of 2.29:1 against its background. WCAG 2.1 AA requires 3.00:1. Replace the colour with #9f9387 (3.00:1).","before":"/* Current: 2.29:1 (needs 3.00:1) */\n.price {\n  color: #b3aaa0;\n}","after":"/* Fixed: 3.00:1 (needs 3.00:1) */\n.price {\n  color: #9f9387;\n}","language":"css","confidence":"high","notes":["Closest colour found by adjusting lightness only — hue and saturation are preserved.","If the colour is inline, change style=\"color: #b3aaa0\" to style=\"color: #9f9387\".","Check :hover, :focus, :active and visited states for the same text/background pair.","Large-text threshold applied (WCAG 1.4.3): 24px normal or 18.66px bold needs 3:1."],"helpUrl":"https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright","tags":["cat.color","wcag2aa","wcag143","TTv5","TT13.c","EN-301-549","EN-9.1.4.3","ACT","RGAAv4","RGAA-3.2.1"]},{"id":"fix-color-contrast-3-zkuyuv","ruleId":"color-contrast","selector":"article:nth-child(2) \u003e .note","impact":"serious","title":"Fix colour contrast on article:nth-child(2) \u003e .note","explanation":"The text has a contrast ratio of 2.29:1 against its background. WCAG 2.1 AA requires 4.50:1. Replace the colour with #807467 (4.55:1).","before":"/* Current: 2.29:1 (needs 4.50:1) */\narticle:nth-child(2) \u003e .note {\n  color: #b3aaa0;\n}","after":"/* Fixed: 4.55:1 (needs 4.50:1) */\narticle:nth-child(2) \u003e .note {\n  color: #807467;\n}","language":"css","confidence":"high","notes":["Closest colour found by adjusting lightness only — hue and saturation are preserved.","If the colour is inline, change style=\"color: #b3aaa0\" to style=\"color: #807467\".","Check :hover, :focus, :active and visited states for the same text/background pair."],"helpUrl":"https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright","tags":["cat.color","wcag2aa","wcag143","TTv5","TT13.c","EN-301-549","EN-9.1.4.3","ACT","RGAAv4","RGAA-3.2.1"]},{"id":"fix-color-contrast-4-r7pu55","ruleId":"color-contrast","selector":".footer-note","impact":"serious","title":"Fix colour contrast on .footer-note","explanation":"The text has a contrast ratio of 2.21:1 against its background. WCAG 2.1 AA requires 4.50:1. Replace the colour with #7e7265 (4.52:1).","before":"/* Current: 2.21:1 (needs 4.50:1) */\n.footer-note {\n  color: #b3aaa0;\n}","after":"/* Fixed: 4.52:1 (needs 4.50:1) */\n.footer-note {\n  color: #7e7265;\n}","language":"css","confidence":"high","notes":["Closest colour found by adjusting lightness only — hue and saturation are preserved.","If the colour is inline, change style=\"color: #b3aaa0\" to style=\"color: #7e7265\".","Check :hover, :focus, :active and visited states for the same text/background pair."],"helpUrl":"https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright","tags":["cat.color","wcag2aa","wcag143","TTv5","TT13.c","EN-301-549","EN-9.1.4.3","ACT","RGAAv4","RGAA-3.2.1"]},{"id":"fix-document-title-0-1ns5yv","ruleId":"document-title","selector":"html","impact":"serious","title":"Give the page a descriptive title","explanation":"Each page needs a unique \u003ctitle\u003e that identifies its subject and, ideally, the site. It is the first thing screen readers announce.","before":"\u003chtml\u003e","after":"\u003ctitle\u003eDescriptive page title | Site name\u003c/title\u003e","language":"html","confidence":"manual","notes":["Put the most specific information first.","Keep it concise (roughly 50–60 characters).","Make every page title unique."],"helpUrl":"https://dequeuniversity.com/rules/axe/4.14/document-title?application=playwright","tags":["cat.text-alternatives","wcag2a","wcag242","TTv5","TT12.a","EN-301-549","EN-9.2.4.2","ACT","RGAAv4","RGAA-8.5.1"]},{"id":"fix-frame-title-0-1lpoa0","ruleId":"frame-title","selector":"iframe","impact":"serious","title":"Give this frame a descriptive title","explanation":"Screen-reader users navigate between frames by title. Describe the embedded content, not just \"frame\".","before":"\u003ciframe src=\"map.html\" width=\"100%\" height=\"220\"\u003e","after":"\u003ciframe src=\"map.html\" width=\"100%\" height=\"220\" title=\"Map\"\u003e","language":"html","confidence":"medium","notes":["Use a unique title for each frame.","If the frame is decorative, consider removing it or hiding it from assistive technology."],"helpUrl":"https://dequeuniversity.com/rules/axe/4.14/frame-title?application=playwright","tags":["cat.text-alternatives","wcag2a","wcag412","section508","section508.22.i","TTv5","TT12.d","EN-301-549","EN-9.4.1.2","RGAAv4","RGAA-2.1.1"]},{"id":"fix-html-has-lang-0-1ns5yv","ruleId":"html-has-lang","selector":"html","impact":"serious","title":"Declare the page language","explanation":"Assistive technology uses the document language to choose pronunciation rules. Add the correct BCP 47 language tag to the \u003chtml\u003e element.","before":"\u003chtml\u003e","after":"\u003chtml lang=\"en\"\u003e","language":"html","confidence":"high","notes":["Use the language actually used by the page, for example lang=\"de\", lang=\"fr\" or lang=\"en-GB\".","If the page mixes languages, wrap foreign-language passages in an element with its own lang attribute.","The default \"en\" below is a starting point — change it if your page is not in English."],"helpUrl":"https://dequeuniversity.com/rules/axe/4.14/html-has-lang?application=playwright","tags":["cat.language","wcag2a","wcag311","TTv5","TT11.a","EN-301-549","EN-9.3.1.1","ACT","RGAAv4","RGAA-8.3.1"]},{"id":"fix-image-alt-0-tyu2m0","ruleId":"image-alt","selector":"img[width=\"32\"]","impact":"critical","title":"Add alternative text to this image","explanation":"Images that convey information need a short text alternative. Replace the placeholder with the purpose of the image, not a literal description of every pixel.","before":"\u003cimg src=\"images/harbor-and-bean-logo.svg\" width=\"32\" height=\"32\"\u003e","after":"\u003cimg src=\"images/harbor-and-bean-logo.svg\" width=\"32\" height=\"32\" alt=\"TODO: Describe this image (for example: Harbor and bean logo)\"\u003e","language":"html","confidence":"medium","notes":["Replace the TODO with a concise description (usually 5–15 words).","Do not start with \"image of\" or \"picture of\" — screen readers already announce that.","If the image is purely decorative, use alt=\"\" so assistive technology skips it.","For charts or infographics, put the key takeaway in alt and repeat the full data nearby.","If the image is a logo, use the company name followed by \"logo\" (for example, alt=\"Acme logo\")."],"helpUrl":"https://dequeuniversity.com/rules/axe/4.14/image-alt?application=playwright","tags":["cat.text-alternatives","wcag2a","wcag111","section508","section508.22.a","TTv5","TT7.a","TT7.b","EN-301-549","EN-9.1.1.1","ACT","RGAAv4","RGAA-1.1.1"]},{"id":"fix-image-alt-1-1v1dqu","ruleId":"image-alt","selector":".hero-img","impact":"critical","title":"Add alternative text to this image","explanation":"Images that convey information need a short text alternative. Replace the placeholder with the purpose of the image, not a literal description of every pixel.","before":"\u003cimg class=\"hero-img\" src=\"images/hero-pour-over-coffee.svg\" width=\"620\" height=\"440\"\u003e","after":"\u003cimg class=\"hero-img\" src=\"images/hero-pour-over-coffee.svg\" width=\"620\" height=\"440\" alt=\"TODO: Describe this image (for example: Hero pour over coffee)\"\u003e","language":"html","confidence":"medium","notes":["Replace the TODO with a concise description (usually 5–15 words).","Do not start with \"image of\" or \"picture of\" — screen readers already announce that.","If the image is purely decorative, use alt=\"\" so assistive technology skips it.","For charts or infographics, put the key takeaway in alt and repeat the full data nearby.","If the image is a logo, use the company name followed by \"logo\" (for example, alt=\"Acme logo\")."],"helpUrl":"https://dequeuniversity.com/rules/axe/4.14/image-alt?application=playwright","tags":["cat.text-alternatives","wcag2a","wcag111","section508","section508.22.a","TTv5","TT7.a","TT7.b","EN-301-549","EN-9.1.1.1","ACT","RGAAv4","RGAA-1.1.1"]},{"id":"fix-image-alt-2-1ui7sr","ruleId":"image-alt","selector":"article:nth-child(1) \u003e img[width=\"320\"][height=\"260\"]","impact":"critical","title":"Add alternative text to this image","explanation":"Images that convey information need a short text alternative. Replace the placeholder with the purpose of the image, not a literal description of every pixel.","before":"\u003cimg src=\"images/ethiopia-yirgacheffe-bag.svg\" width=\"320\" height=\"260\"\u003e","after":"\u003cimg src=\"images/ethiopia-yirgacheffe-bag.svg\" width=\"320\" height=\"260\" alt=\"TODO: Describe this image (for example: Ethiopia yirgacheffe bag)\"\u003e","language":"html","confidence":"medium","notes":["Replace the TODO with a concise description (usually 5–15 words).","Do not start with \"image of\" or \"picture of\" — screen readers already announce that.","If the image is purely decorative, use alt=\"\" so assistive technology skips it.","For charts or infographics, put the key takeaway in alt and repeat the full data nearby.","If the image is a logo, use the company name followed by \"logo\" (for example, alt=\"Acme logo\")."],"helpUrl":"https://dequeuniversity.com/rules/axe/4.14/image-alt?application=playwright","tags":["cat.text-alternatives","wcag2a","wcag111","section508","section508.22.a","TTv5","TT7.a","TT7.b","EN-301-549","EN-9.1.1.1","ACT","RGAAv4","RGAA-1.1.1"]},{"id":"fix-label-0-1w221x","ruleId":"label","selector":"input[type=\"search\"]","impact":"critical","title":"Add a label to this input","explanation":"The input has no programmatic label. A \u003clabel for=\"...\"\u003e linked to the field id gives screen-reader and voice-control users a reliable name.","before":"\u003cinput type=\"search\" name=\"q\"\u003e","after":"\u003clabel for=\"eaa-search-ce345a\"\u003eSearch\u003c/label\u003e\n\u003cinput type=\"search\" name=\"q\" id=\"eaa-search-ce345a\"\u003e","language":"html","confidence":"high","notes":["The generated id \"eaa-search-ce345a\" is stable for this element; reuse it in your markup.","If the field already has an id, keep it — the label uses the existing value.","A visible \u003clabel\u003e benefits everyone; aria-label should be a fallback, not the default."],"helpUrl":"https://dequeuniversity.com/rules/axe/4.14/label?application=playwright","tags":["cat.forms","wcag2a","wcag412","section508","section508.22.n","TTv5","TT5.c","EN-301-549","EN-9.4.1.2","ACT","RGAAv4","RGAA-11.1.1"]},{"id":"fix-label-1-1gt2vr","ruleId":"label","selector":"input[type=\"email\"]","impact":"critical","title":"Add a label to this input","explanation":"The input has no programmatic label. A \u003clabel for=\"...\"\u003e linked to the field id gives screen-reader and voice-control users a reliable name.","before":"\u003cinput type=\"email\" name=\"email\" autocomplete=\"email\"\u003e","after":"\u003clabel for=\"eaa-email-1hmfaa\"\u003eEmail\u003c/label\u003e\n\u003cinput type=\"email\" name=\"email\" autocomplete=\"email\" id=\"eaa-email-1hmfaa\"\u003e","language":"html","confidence":"high","notes":["The generated id \"eaa-email-1hmfaa\" is stable for this element; reuse it in your markup.","If the field already has an id, keep it — the label uses the existing value.","A visible \u003clabel\u003e benefits everyone; aria-label should be a fallback, not the default."],"helpUrl":"https://dequeuniversity.com/rules/axe/4.14/label?application=playwright","tags":["cat.forms","wcag2a","wcag412","section508","section508.22.n","TTv5","TT5.c","EN-301-549","EN-9.4.1.2","ACT","RGAAv4","RGAA-11.1.1"]},{"id":"fix-link-name-0-1heqz0","ruleId":"link-name","selector":"#cart-link","impact":"serious","title":"Give this link an accessible name","explanation":"The link has no text or ARIA name. The inferred name \"Shopping cart\" comes from its icon, class, id or href. Apply the attribute and adjust the wording if needed.","before":"\u003ca class=\"icon-btn cart-link\" id=\"cart-link\" href=\"/cart\"\u003e","after":"\u003ca class=\"icon-btn cart-link\" id=\"cart-link\" href=\"/cart\" aria-label=\"Shopping cart\"\u003e\n        \u003csvg class=\"icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"\u003e\u003ccircle cx=\"9\" cy=\"20\" r=\"1.4\"\u003e\u003c/circle\u003e\u003ccircle cx=\"18\" cy=\"20\" r=\"1.4\"\u003e\u003c/circle\u003e\u003cpath d=\"M3 4h2l2.4 11h11.2l2-8H7\"\u003e\u003c/path\u003e\u003c/svg\u003e\n      \u003c/a\u003e","language":"html","confidence":"medium","notes":["Confirm the inferred label matches what the control actually does.","Visible text is better than aria-label when the design allows it; use a visually-hidden span if needed.","Mark decorative icon fonts / SVGs inside the control with aria-hidden=\"true\"."],"helpUrl":"https://dequeuniversity.com/rules/axe/4.14/link-name?application=playwright","tags":["cat.name-role-value","wcag2a","wcag244","wcag412","section508","section508.22.a","TTv5","TT6.a","EN-301-549","EN-9.2.4.4","EN-9.4.1.2","ACT","RGAAv4","RGAA-6.2.1"]},{"id":"fix-meta-viewport-0-1w76ka","ruleId":"meta-viewport","selector":"meta[name=\"viewport\"]","impact":"moderate","title":"Allow users to zoom","explanation":"Disabling pinch-zoom or capping maximum-scale prevents low-vision users from enlarging content. Keep user-scalable and set maximum-scale to 5 or higher.","before":"\u003cmeta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no\"\u003e","after":"\u003cmeta name=\"viewport\" content=\"width=device-width, initial-scale=1\"\u003e","language":"html","confidence":"high","notes":["Never use user-scalable=no or maximum-scale=1 on a responsive site.","Test at 200% and 400% zoom."],"helpUrl":"https://dequeuniversity.com/rules/axe/4.14/meta-viewport?application=playwright","tags":["cat.sensory-and-visual-cues","wcag2aa","wcag144","EN-301-549","EN-9.1.4.4","ACT","RGAAv4","RGAA-10.4.2"]},{"id":"fix-select-name-0-4xe5v1","ruleId":"select-name","selector":"select","impact":"critical","title":"Add a label to this select","explanation":"The select has no programmatic label. A \u003clabel for=\"...\"\u003e linked to the field id gives screen-reader and voice-control users a reliable name.","before":"\u003cselect name=\"roast\"\u003e\n              \u003coption value=\"\"\u003eChoose a roast\u003c/option\u003e\n              \u003coption value=\"light\"\u003eLight\u003c/option\u003e\n              \u003coption value=\"medium\"\u003eMedium\u003c/option\u003e\n              \u003coption value=\"dark\"\u003eDark\u003c/option\u003e\n            \u003c/select\u003e","after":"\u003clabel for=\"eaa-roast-137ha8\"\u003eRoast\u003c/label\u003e\n\u003cselect name=\"roast\" id=\"eaa-roast-137ha8\"\u003e\n              \u003coption value=\"\"\u003eChoose a roast\u003c/option\u003e\n              \u003coption value=\"light\"\u003eLight\u003c/option\u003e\n              \u003coption value=\"medium\"\u003eMedium\u003c/option\u003e\n              \u003coption value=\"dark\"\u003eDark\u003c/option\u003e\n            \u003c/select\u003e","language":"html","confidence":"high","notes":["The generated id \"eaa-roast-137ha8\" is stable for this element; reuse it in your markup.","If the field already has an id, keep it — the label uses the existing value.","A visible \u003clabel\u003e benefits everyone; aria-label should be a fallback, not the default.","For a \u003cselect\u003e, the label element must reference the select id exactly as shown."],"helpUrl":"https://dequeuniversity.com/rules/axe/4.14/select-name?application=playwright","tags":["cat.forms","wcag2a","wcag412","section508","section508.22.n","TTv5","TT5.c","EN-301-549","EN-9.4.1.2","ACT","RGAAv4","RGAA-11.1.1"]}],"counts":{"critical":8,"serious":9,"moderate":1,"minor":0,"total":18},"passCount":43,"incompleteCount":0}],"summary":{"pagesScanned":1,"pagesFailed":0,"violations":10,"issues":18,"fixes":18,"severity":{"critical":8,"serious":9,"moderate":1,"minor":0,"total":18},"passCount":43,"incompleteCount":0,"score":59},"tier":"pro","limits":{"requestedMaxPages":1,"effectiveMaxPages":1,"freeMode":false},"generator":{"name":"EAA-Fixer","version":"1.0.2"},"license":{"valid":true,"tier":"pro","customerName":"Sample Agency","customerEmail":"hello@sample-agency.example","status":"granted"},"checkoutUrl":"https://buy.polar.sh/polar_cl_buPIUhfn4b6efTKzNCDp25FFH1dxplHwSjzib4EPfBj","eaaNote":"The European Accessibility Act (Directive (EU) 2019/882) applies from 28 June 2025. It references EN 301 549, which incorporates WCAG 2.1 Level AA. Automated checks cover only part of WCAG; combine this report with manual and assistive-technology testing.","wcagTags":["wcag2a","wcag2aa","wcag21a","wcag21aa"]};</script>
+  <script>
+    (function () {
+      'use strict';
+
+      var root = document.documentElement;
+      var data = window.__EAA_REPORT__ || {};
+      var storageKey = 'eaa-fixer-theme';
+      var themeBtn = document.getElementById('theme-toggle');
+      var themeIcon = themeBtn ? themeBtn.querySelector('.theme-icon') : null;
+
+      function systemTheme() {
+        try {
+          return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        } catch (error) {
+          return 'light';
+        }
+      }
+      function currentTheme() {
+        var value = root.getAttribute('data-theme');
+        return value === 'auto' || !value ? systemTheme() : value;
+      }
+      function updateThemeButton() {
+        if (!themeBtn) return;
+        var dark = currentTheme() === 'dark';
+        themeBtn.setAttribute('aria-label', dark ? 'Switch to light theme' : 'Switch to dark theme');
+        themeBtn.setAttribute('title', dark ? 'Switch to light theme' : 'Switch to dark theme');
+        if (themeIcon) themeIcon.textContent = dark ? '☀' : '☾';
+      }
+      try {
+        var savedTheme = localStorage.getItem(storageKey);
+        if (savedTheme === 'light' || savedTheme === 'dark') root.setAttribute('data-theme', savedTheme);
+      } catch (error) { /* private mode */ }
+      updateThemeButton();
+
+      if (themeBtn) {
+        themeBtn.addEventListener('click', function () {
+          var next = currentTheme() === 'dark' ? 'light' : 'dark';
+          root.setAttribute('data-theme', next);
+          try { localStorage.setItem(storageKey, next); } catch (error) { /* ignore */ }
+          updateThemeButton();
+        });
+      }
+
+      var severity = 'all';
+      var query = '';
+      var cards = Array.prototype.slice.call(document.querySelectorAll('[data-violation]'));
+      var chips = Array.prototype.slice.call(document.querySelectorAll('[data-filter]'));
+      var search = document.getElementById('report-search');
+      var noResults = document.getElementById('no-results');
+      var visibleCount = document.getElementById('visible-count');
+      var copyLive = document.getElementById('copy-live');
+
+      function applyFilters() {
+        var normalizedQuery = query.trim().toLowerCase();
+        var visible = 0;
+
+        cards.forEach(function (card) {
+          var severityMatch = severity === 'all' || card.getAttribute('data-severity') === severity;
+          var haystack = card.getAttribute('data-search') || '';
+          var queryMatch = !normalizedQuery || haystack.indexOf(normalizedQuery) !== -1;
+          var show = severityMatch && queryMatch;
+          card.hidden = !show;
+          if (show) visible += 1;
+        });
+
+        Array.prototype.slice.call(document.querySelectorAll('[data-page-section]')).forEach(function (section) {
+          if (section.querySelector('.page-error')) {
+            section.hidden = false;
+          } else if (section.getAttribute('data-empty-page') === 'true') {
+            section.hidden = !(severity === 'all' && !normalizedQuery);
+          } else {
+            section.hidden = section.querySelectorAll('[data-violation]:not([hidden])').length === 0;
+          }
+        });
+
+        if (noResults) noResults.hidden = visible !== 0 || cards.length === 0;
+        if (visibleCount) visibleCount.textContent = visible + (visible === 1 ? ' issue shown.' : ' issues shown.');
+      }
+
+      chips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          severity = chip.getAttribute('data-filter') || 'all';
+          chips.forEach(function (candidate) {
+            var active = candidate === chip;
+            candidate.setAttribute('aria-pressed', active ? 'true' : 'false');
+          });
+          applyFilters();
+        });
+      });
+
+      if (search) {
+        search.addEventListener('input', function () {
+          query = search.value || '';
+          applyFilters();
+        });
+      }
+
+      var clear = document.getElementById('clear-filters');
+      if (clear) {
+        clear.addEventListener('click', function () {
+          severity = 'all';
+          query = '';
+          if (search) search.value = '';
+          chips.forEach(function (chip) {
+            chip.setAttribute('aria-pressed', chip.getAttribute('data-filter') === 'all' ? 'true' : 'false');
+          });
+          applyFilters();
+          if (search) search.focus();
+        });
+      }
+
+      function fallbackCopy(text, done) {
+        var area = document.createElement('textarea');
+        area.value = text;
+        area.setAttribute('readonly', '');
+        area.style.position = 'fixed';
+        area.style.top = '-9999px';
+        area.style.opacity = '0';
+        document.body.appendChild(area);
+        area.select();
+        var ok = false;
+        try { ok = document.execCommand('copy'); } catch (error) { ok = false; }
+        document.body.removeChild(area);
+        if (ok) done();
+        else window.prompt('Copy this fix:', text);
+      }
+
+      function announce(message) {
+        if (!copyLive) return;
+        copyLive.textContent = '';
+        window.setTimeout(function () { copyLive.textContent = message; }, 30);
+      }
+
+      document.addEventListener('click', function (event) {
+        var target = event.target;
+        var button = target && target.closest ? target.closest('[data-copy]') : null;
+        if (!button) return;
+
+        var code = document.getElementById(button.getAttribute('data-copy'));
+        if (!code) return;
+        var text = code.textContent || '';
+        var original = button.textContent;
+
+        function done() {
+          button.textContent = 'Copied!';
+          button.classList.add('copied');
+          announce('Fix copied to clipboard.');
+          window.setTimeout(function () {
+            button.textContent = original;
+            button.classList.remove('copied');
+          }, 1600);
+        }
+
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(done).catch(function () { fallbackCopy(text, done); });
+        } else {
+          fallbackCopy(text, done);
+        }
+      });
+
+      var printBtn = document.getElementById('print-btn');
+      if (printBtn) printBtn.addEventListener('click', function () { window.print(); });
+
+      var download = document.getElementById('download-json');
+      if (download) {
+        download.addEventListener('click', function () {
+          try {
+            var blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
+            var url = URL.createObjectURL(blob);
+            var link = document.createElement('a');
+            link.href = url;
+            link.download = 'eaa-report.json';
+            document.body.appendChild(link);
+            link.click();
+            link.remove();
+            window.setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+          } catch (error) {
+            window.alert('Could not create the JSON download in this browser. Use the JSON file written by the CLI instead.');
+          }
+        });
+      }
+
+      applyFilters();
+    })();
+  </script>
+</body>
+</html>
